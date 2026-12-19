@@ -6,7 +6,7 @@
     "transaction_type": "bills_buy",
     "rate": 115.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212140"
+    "scraped_at": "2026-12-19T11:34:43.972500"
   },
   {
     "bank_name": "HSBC",
@@ -15,7 +15,7 @@
     "transaction_type": "bills_sell",
     "rate": 120.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212152"
+    "scraped_at": "2026-12-19T11:34:43.972512"
   },
   {
     "bank_name": "HSBC",
@@ -24,7 +24,7 @@
     "transaction_type": "tt_buy",
     "rate": 115.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212156"
+    "scraped_at": "2026-12-19T11:34:43.972517"
   },
   {
     "bank_name": "HSBC",
@@ -33,7 +33,7 @@
     "transaction_type": "tt_sell",
     "rate": 120.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212160"
+    "scraped_at": "2026-12-19T11:34:43.972521"
   },
   {
     "bank_name": "HSBC",
@@ -42,7 +42,7 @@
     "transaction_type": "cash_buy",
     "rate": 115.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212164"
+    "scraped_at": "2026-12-19T11:34:43.972524"
   },
   {
     "bank_name": "HSBC",
@@ -51,7 +51,7 @@
     "transaction_type": "cash_sell",
     "rate": 120.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212167"
+    "scraped_at": "2026-12-19T11:34:43.972528"
   },
   {
     "bank_name": "HSBC",
@@ -60,7 +60,7 @@
     "transaction_type": "bills_buy",
     "rate": 90.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212197"
+    "scraped_at": "2026-12-19T11:34:43.972558"
   },
   {
     "bank_name": "HSBC",
@@ -69,7 +69,7 @@
     "transaction_type": "bills_sell",
     "rate": 93.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212201"
+    "scraped_at": "2026-12-19T11:34:43.972562"
   },
   {
     "bank_name": "HSBC",
@@ -78,7 +78,7 @@
     "transaction_type": "tt_buy",
     "rate": 90.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212207"
+    "scraped_at": "2026-12-19T11:34:43.972569"
   },
   {
     "bank_name": "HSBC",
@@ -87,7 +87,7 @@
     "transaction_type": "tt_sell",
     "rate": 93.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212212"
+    "scraped_at": "2026-12-19T11:34:43.972573"
   },
   {
     "bank_name": "HSBC",
@@ -96,7 +96,7 @@
     "transaction_type": "cash_buy",
     "rate": 90.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212215"
+    "scraped_at": "2026-12-19T11:34:43.972576"
   },
   {
     "bank_name": "HSBC",
@@ -105,7 +105,7 @@
     "transaction_type": "cash_sell",
     "rate": 93.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212219"
+    "scraped_at": "2026-12-19T11:34:43.972580"
   },
   {
     "bank_name": "HSBC",
@@ -114,7 +114,7 @@
     "transaction_type": "bills_buy",
     "rate": 62.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212242"
+    "scraped_at": "2026-12-19T11:34:43.972603"
   },
   {
     "bank_name": "HSBC",
@@ -123,7 +123,7 @@
     "transaction_type": "bills_sell",
     "rate": 65.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212246"
+    "scraped_at": "2026-12-19T11:34:43.972607"
   },
   {
     "bank_name": "HSBC",
@@ -132,7 +132,7 @@
     "transaction_type": "tt_buy",
     "rate": 62.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212249"
+    "scraped_at": "2026-12-19T11:34:43.972610"
   },
   {
     "bank_name": "HSBC",
@@ -141,7 +141,7 @@
     "transaction_type": "tt_sell",
     "rate": 65.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212251"
+    "scraped_at": "2026-12-19T11:34:43.972613"
   },
   {
     "bank_name": "HSBC",
@@ -150,7 +150,7 @@
     "transaction_type": "cash_buy",
     "rate": 62.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212255"
+    "scraped_at": "2026-12-19T11:34:43.972616"
   },
   {
     "bank_name": "HSBC",
@@ -159,7 +159,7 @@
     "transaction_type": "cash_sell",
     "rate": 65.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212258"
+    "scraped_at": "2026-12-19T11:34:43.972619"
   },
   {
     "bank_name": "HSBC",
@@ -168,7 +168,7 @@
     "transaction_type": "bills_buy",
     "rate": 96.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212278"
+    "scraped_at": "2026-12-19T11:34:43.972639"
   },
   {
     "bank_name": "HSBC",
@@ -177,7 +177,7 @@
     "transaction_type": "bills_sell",
     "rate": 101.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212281"
+    "scraped_at": "2026-12-19T11:34:43.972642"
   },
   {
     "bank_name": "HSBC",
@@ -186,7 +186,7 @@
     "transaction_type": "tt_buy",
     "rate": 96.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212284"
+    "scraped_at": "2026-12-19T11:34:43.972645"
   },
   {
     "bank_name": "HSBC",
@@ -195,7 +195,7 @@
     "transaction_type": "tt_sell",
     "rate": 101.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212287"
+    "scraped_at": "2026-12-19T11:34:43.972648"
   },
   {
     "bank_name": "HSBC",
@@ -204,7 +204,7 @@
     "transaction_type": "cash_buy",
     "rate": 96.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212290"
+    "scraped_at": "2026-12-19T11:34:43.972651"
   },
   {
     "bank_name": "HSBC",
@@ -213,7 +213,7 @@
     "transaction_type": "cash_sell",
     "rate": 101.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212292"
+    "scraped_at": "2026-12-19T11:34:43.972654"
   },
   {
     "bank_name": "HSBC",
@@ -222,7 +222,7 @@
     "transaction_type": "bills_buy",
     "rate": 58.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212312"
+    "scraped_at": "2026-12-19T11:34:43.972673"
   },
   {
     "bank_name": "HSBC",
@@ -231,7 +231,7 @@
     "transaction_type": "bills_sell",
     "rate": 61.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212331"
+    "scraped_at": "2026-12-19T11:34:43.972677"
   },
   {
     "bank_name": "HSBC",
@@ -240,7 +240,7 @@
     "transaction_type": "tt_buy",
     "rate": 58.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212334"
+    "scraped_at": "2026-12-19T11:34:43.972680"
   },
   {
     "bank_name": "HSBC",
@@ -249,7 +249,7 @@
     "transaction_type": "tt_sell",
     "rate": 61.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212338"
+    "scraped_at": "2026-12-19T11:34:43.972683"
   },
   {
     "bank_name": "HSBC",
@@ -258,7 +258,7 @@
     "transaction_type": "cash_buy",
     "rate": 58.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212340"
+    "scraped_at": "2026-12-19T11:34:43.972686"
   },
   {
     "bank_name": "HSBC",
@@ -267,7 +267,7 @@
     "transaction_type": "cash_sell",
     "rate": 61.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212343"
+    "scraped_at": "2026-12-19T11:34:43.972689"
   },
   {
     "bank_name": "HSBC",
@@ -276,7 +276,7 @@
     "transaction_type": "bills_buy",
     "rate": 11.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212365"
+    "scraped_at": "2026-12-19T11:34:43.972708"
   },
   {
     "bank_name": "HSBC",
@@ -285,7 +285,7 @@
     "transaction_type": "bills_sell",
     "rate": 12.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212368"
+    "scraped_at": "2026-12-19T11:34:43.972711"
   },
   {
     "bank_name": "HSBC",
@@ -294,7 +294,7 @@
     "transaction_type": "tt_buy",
     "rate": 11.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212371"
+    "scraped_at": "2026-12-19T11:34:43.972714"
   },
   {
     "bank_name": "HSBC",
@@ -303,7 +303,7 @@
     "transaction_type": "tt_sell",
     "rate": 12.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212374"
+    "scraped_at": "2026-12-19T11:34:43.972717"
   },
   {
     "bank_name": "HSBC",
@@ -312,7 +312,7 @@
     "transaction_type": "cash_buy",
     "rate": 11.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212377"
+    "scraped_at": "2026-12-19T11:34:43.972720"
   },
   {
     "bank_name": "HSBC",
@@ -321,7 +321,7 @@
     "transaction_type": "cash_sell",
     "rate": 12.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212380"
+    "scraped_at": "2026-12-19T11:34:43.972722"
   },
   {
     "bank_name": "HSBC",
@@ -330,7 +330,7 @@
     "transaction_type": "bills_buy",
     "rate": 68.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212398"
+    "scraped_at": "2026-12-19T11:34:43.972741"
   },
   {
     "bank_name": "HSBC",
@@ -339,7 +339,7 @@
     "transaction_type": "bills_sell",
     "rate": 72.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212401"
+    "scraped_at": "2026-12-19T11:34:43.972744"
   },
   {
     "bank_name": "HSBC",
@@ -348,7 +348,7 @@
     "transaction_type": "tt_buy",
     "rate": 68.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212404"
+    "scraped_at": "2026-12-19T11:34:43.972747"
   },
   {
     "bank_name": "HSBC",
@@ -357,7 +357,7 @@
     "transaction_type": "tt_sell",
     "rate": 72.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212407"
+    "scraped_at": "2026-12-19T11:34:43.972750"
   },
   {
     "bank_name": "HSBC",
@@ -366,7 +366,7 @@
     "transaction_type": "cash_buy",
     "rate": 68.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212410"
+    "scraped_at": "2026-12-19T11:34:43.972753"
   },
   {
     "bank_name": "HSBC",
@@ -375,7 +375,7 @@
     "transaction_type": "cash_sell",
     "rate": 72.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212413"
+    "scraped_at": "2026-12-19T11:34:43.972756"
   },
   {
     "bank_name": "HSBC",
@@ -384,7 +384,7 @@
     "transaction_type": "bills_buy",
     "rate": 24.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212431"
+    "scraped_at": "2026-12-19T11:34:43.972776"
   },
   {
     "bank_name": "HSBC",
@@ -393,7 +393,7 @@
     "transaction_type": "bills_sell",
     "rate": 25.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212434"
+    "scraped_at": "2026-12-19T11:34:43.972779"
   },
   {
     "bank_name": "HSBC",
@@ -402,7 +402,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212437"
+    "scraped_at": "2026-12-19T11:34:43.972782"
   },
   {
     "bank_name": "HSBC",
@@ -411,7 +411,7 @@
     "transaction_type": "tt_sell",
     "rate": 25.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212440"
+    "scraped_at": "2026-12-19T11:34:43.972785"
   },
   {
     "bank_name": "HSBC",
@@ -420,7 +420,7 @@
     "transaction_type": "cash_buy",
     "rate": 24.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212442"
+    "scraped_at": "2026-12-19T11:34:43.972788"
   },
   {
     "bank_name": "HSBC",
@@ -429,7 +429,7 @@
     "transaction_type": "cash_sell",
     "rate": 25.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212445"
+    "scraped_at": "2026-12-19T11:34:43.972791"
   },
   {
     "bank_name": "HSBC",
@@ -438,7 +438,7 @@
     "transaction_type": "bills_buy",
     "rate": 48.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212467"
+    "scraped_at": "2026-12-19T11:34:43.972809"
   },
   {
     "bank_name": "HSBC",
@@ -447,7 +447,7 @@
     "transaction_type": "bills_sell",
     "rate": 50.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212471"
+    "scraped_at": "2026-12-19T11:34:43.972812"
   },
   {
     "bank_name": "HSBC",
@@ -456,7 +456,7 @@
     "transaction_type": "tt_buy",
     "rate": 48.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212473"
+    "scraped_at": "2026-12-19T11:34:43.972815"
   },
   {
     "bank_name": "HSBC",
@@ -465,7 +465,7 @@
     "transaction_type": "tt_sell",
     "rate": 50.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212476"
+    "scraped_at": "2026-12-19T11:34:43.972818"
   },
   {
     "bank_name": "HSBC",
@@ -474,7 +474,7 @@
     "transaction_type": "cash_buy",
     "rate": 48.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212479"
+    "scraped_at": "2026-12-19T11:34:43.972821"
   },
   {
     "bank_name": "HSBC",
@@ -483,7 +483,7 @@
     "transaction_type": "cash_sell",
     "rate": 50.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212482"
+    "scraped_at": "2026-12-19T11:34:43.972824"
   },
   {
     "bank_name": "HSBC",
@@ -492,7 +492,7 @@
     "transaction_type": "bills_buy",
     "rate": 237.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212500"
+    "scraped_at": "2026-12-19T11:34:43.972841"
   },
   {
     "bank_name": "HSBC",
@@ -501,7 +501,7 @@
     "transaction_type": "bills_sell",
     "rate": 251.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212503"
+    "scraped_at": "2026-12-19T11:34:43.972845"
   },
   {
     "bank_name": "HSBC",
@@ -510,7 +510,7 @@
     "transaction_type": "tt_buy",
     "rate": 237.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212506"
+    "scraped_at": "2026-12-19T11:34:43.972848"
   },
   {
     "bank_name": "HSBC",
@@ -519,7 +519,7 @@
     "transaction_type": "tt_sell",
     "rate": 251.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212509"
+    "scraped_at": "2026-12-19T11:34:43.972851"
   },
   {
     "bank_name": "HSBC",
@@ -528,7 +528,7 @@
     "transaction_type": "cash_buy",
     "rate": 237.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212512"
+    "scraped_at": "2026-12-19T11:34:43.972854"
   },
   {
     "bank_name": "HSBC",
@@ -537,7 +537,7 @@
     "transaction_type": "cash_sell",
     "rate": 251.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212514"
+    "scraped_at": "2026-12-19T11:34:43.972857"
   },
   {
     "bank_name": "HSBC",
@@ -546,7 +546,7 @@
     "transaction_type": "bills_buy",
     "rate": 103.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212532"
+    "scraped_at": "2026-12-19T11:34:43.972874"
   },
   {
     "bank_name": "HSBC",
@@ -555,7 +555,7 @@
     "transaction_type": "bills_sell",
     "rate": 109.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212535"
+    "scraped_at": "2026-12-19T11:34:43.972878"
   },
   {
     "bank_name": "HSBC",
@@ -564,7 +564,7 @@
     "transaction_type": "tt_buy",
     "rate": 103.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212537"
+    "scraped_at": "2026-12-19T11:34:43.972880"
   },
   {
     "bank_name": "HSBC",
@@ -573,7 +573,7 @@
     "transaction_type": "tt_sell",
     "rate": 109.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212540"
+    "scraped_at": "2026-12-19T11:34:43.972883"
   },
   {
     "bank_name": "HSBC",
@@ -582,7 +582,7 @@
     "transaction_type": "cash_buy",
     "rate": 103.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212543"
+    "scraped_at": "2026-12-19T11:34:43.972886"
   },
   {
     "bank_name": "HSBC",
@@ -591,7 +591,7 @@
     "transaction_type": "cash_sell",
     "rate": 109.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212546"
+    "scraped_at": "2026-12-19T11:34:43.972889"
   },
   {
     "bank_name": "HSBC",
@@ -600,7 +600,7 @@
     "transaction_type": "bills_buy",
     "rate": 13.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212563"
+    "scraped_at": "2026-12-19T11:34:43.972907"
   },
   {
     "bank_name": "HSBC",
@@ -609,7 +609,7 @@
     "transaction_type": "bills_sell",
     "rate": 14.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212566"
+    "scraped_at": "2026-12-19T11:34:43.972910"
   },
   {
     "bank_name": "HSBC",
@@ -618,7 +618,7 @@
     "transaction_type": "tt_buy",
     "rate": 13.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212569"
+    "scraped_at": "2026-12-19T11:34:43.972913"
   },
   {
     "bank_name": "HSBC",
@@ -627,7 +627,7 @@
     "transaction_type": "tt_sell",
     "rate": 14.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212572"
+    "scraped_at": "2026-12-19T11:34:43.972915"
   },
   {
     "bank_name": "HSBC",
@@ -636,7 +636,7 @@
     "transaction_type": "bills_buy",
     "rate": 12.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212600"
+    "scraped_at": "2026-12-19T11:34:43.972943"
   },
   {
     "bank_name": "HSBC",
@@ -645,7 +645,7 @@
     "transaction_type": "bills_sell",
     "rate": 13.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212603"
+    "scraped_at": "2026-12-19T11:34:43.972946"
   },
   {
     "bank_name": "HSBC",
@@ -654,7 +654,7 @@
     "transaction_type": "tt_buy",
     "rate": 12.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212606"
+    "scraped_at": "2026-12-19T11:34:43.972949"
   },
   {
     "bank_name": "HSBC",
@@ -663,7 +663,7 @@
     "transaction_type": "tt_sell",
     "rate": 13.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212609"
+    "scraped_at": "2026-12-19T11:34:43.972952"
   },
   {
     "bank_name": "HSBC",
@@ -672,7 +672,7 @@
     "transaction_type": "cash_buy",
     "rate": 12.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212612"
+    "scraped_at": "2026-12-19T11:34:43.972955"
   },
   {
     "bank_name": "HSBC",
@@ -681,7 +681,7 @@
     "transaction_type": "cash_sell",
     "rate": 13.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212614"
+    "scraped_at": "2026-12-19T11:34:43.972957"
   },
   {
     "bank_name": "HSBC",
@@ -690,7 +690,7 @@
     "transaction_type": "bills_buy",
     "rate": 0.5583,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212632"
+    "scraped_at": "2026-12-19T11:34:43.972975"
   },
   {
     "bank_name": "HSBC",
@@ -699,7 +699,7 @@
     "transaction_type": "bills_sell",
     "rate": 0.5869,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212639"
+    "scraped_at": "2026-12-19T11:34:43.972979"
   },
   {
     "bank_name": "HSBC",
@@ -708,7 +708,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.5583,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212642"
+    "scraped_at": "2026-12-19T11:34:43.972985"
   },
   {
     "bank_name": "HSBC",
@@ -717,7 +717,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.5869,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212645"
+    "scraped_at": "2026-12-19T11:34:43.972988"
   },
   {
     "bank_name": "HSBC",
@@ -726,7 +726,7 @@
     "transaction_type": "cash_buy",
     "rate": 0.5583,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212648"
+    "scraped_at": "2026-12-19T11:34:43.972991"
   },
   {
     "bank_name": "HSBC",
@@ -735,7 +735,7 @@
     "transaction_type": "cash_sell",
     "rate": 0.5869,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212650"
+    "scraped_at": "2026-12-19T11:34:43.972994"
   },
   {
     "bank_name": "HSBC",
@@ -744,7 +744,7 @@
     "transaction_type": "bills_buy",
     "rate": 284.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212671"
+    "scraped_at": "2026-12-19T11:34:43.973012"
   },
   {
     "bank_name": "HSBC",
@@ -753,7 +753,7 @@
     "transaction_type": "bills_sell",
     "rate": 304.13,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212674"
+    "scraped_at": "2026-12-19T11:34:43.973015"
   },
   {
     "bank_name": "HSBC",
@@ -762,7 +762,7 @@
     "transaction_type": "tt_buy",
     "rate": 284.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212677"
+    "scraped_at": "2026-12-19T11:34:43.973018"
   },
   {
     "bank_name": "HSBC",
@@ -771,7 +771,7 @@
     "transaction_type": "tt_sell",
     "rate": 304.13,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212680"
+    "scraped_at": "2026-12-19T11:34:43.973020"
   },
   {
     "bank_name": "HSBC",
@@ -780,7 +780,7 @@
     "transaction_type": "cash_buy",
     "rate": 284.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212683"
+    "scraped_at": "2026-12-19T11:34:43.973023"
   },
   {
     "bank_name": "HSBC",
@@ -789,7 +789,7 @@
     "transaction_type": "cash_sell",
     "rate": 304.13,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212688"
+    "scraped_at": "2026-12-19T11:34:43.973026"
   },
   {
     "bank_name": "HSBC",
@@ -798,7 +798,7 @@
     "transaction_type": "bills_buy",
     "rate": 4.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212706"
+    "scraped_at": "2026-12-19T11:34:43.973046"
   },
   {
     "bank_name": "HSBC",
@@ -807,7 +807,7 @@
     "transaction_type": "bills_sell",
     "rate": 4.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212709"
+    "scraped_at": "2026-12-19T11:34:43.973050"
   },
   {
     "bank_name": "HSBC",
@@ -816,7 +816,7 @@
     "transaction_type": "tt_buy",
     "rate": 4.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212712"
+    "scraped_at": "2026-12-19T11:34:43.973053"
   },
   {
     "bank_name": "HSBC",
@@ -825,7 +825,7 @@
     "transaction_type": "tt_sell",
     "rate": 4.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212715"
+    "scraped_at": "2026-12-19T11:34:43.973055"
   },
   {
     "bank_name": "HSBC",
@@ -834,7 +834,7 @@
     "transaction_type": "bills_buy",
     "rate": 8.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212739"
+    "scraped_at": "2026-12-19T11:34:43.973080"
   },
   {
     "bank_name": "HSBC",
@@ -843,7 +843,7 @@
     "transaction_type": "bills_sell",
     "rate": 9.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212742"
+    "scraped_at": "2026-12-19T11:34:43.973084"
   },
   {
     "bank_name": "HSBC",
@@ -852,7 +852,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212745"
+    "scraped_at": "2026-12-19T11:34:43.973087"
   },
   {
     "bank_name": "HSBC",
@@ -861,7 +861,7 @@
     "transaction_type": "tt_sell",
     "rate": 9.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212748"
+    "scraped_at": "2026-12-19T11:34:43.973089"
   },
   {
     "bank_name": "HSBC",
@@ -870,7 +870,7 @@
     "transaction_type": "cash_buy",
     "rate": 8.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212750"
+    "scraped_at": "2026-12-19T11:34:43.973092"
   },
   {
     "bank_name": "HSBC",
@@ -879,7 +879,7 @@
     "transaction_type": "cash_sell",
     "rate": 9.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212753"
+    "scraped_at": "2026-12-19T11:34:43.973095"
   },
   {
     "bank_name": "HSBC",
@@ -888,7 +888,7 @@
     "transaction_type": "bills_buy",
     "rate": 232.91,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212770"
+    "scraped_at": "2026-12-19T11:34:43.973113"
   },
   {
     "bank_name": "HSBC",
@@ -897,7 +897,7 @@
     "transaction_type": "bills_sell",
     "rate": 246.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212773"
+    "scraped_at": "2026-12-19T11:34:43.973116"
   },
   {
     "bank_name": "HSBC",
@@ -906,7 +906,7 @@
     "transaction_type": "tt_buy",
     "rate": 232.91,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212776"
+    "scraped_at": "2026-12-19T11:34:43.973119"
   },
   {
     "bank_name": "HSBC",
@@ -915,7 +915,7 @@
     "transaction_type": "tt_sell",
     "rate": 246.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212779"
+    "scraped_at": "2026-12-19T11:34:43.973121"
   },
   {
     "bank_name": "HSBC",
@@ -924,7 +924,7 @@
     "transaction_type": "cash_buy",
     "rate": 232.91,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212784"
+    "scraped_at": "2026-12-19T11:34:43.973124"
   },
   {
     "bank_name": "HSBC",
@@ -933,7 +933,7 @@
     "transaction_type": "cash_sell",
     "rate": 246.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212787"
+    "scraped_at": "2026-12-19T11:34:43.973127"
   },
   {
     "bank_name": "HSBC",
@@ -942,7 +942,7 @@
     "transaction_type": "bills_buy",
     "rate": 24.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212805"
+    "scraped_at": "2026-12-19T11:34:43.973145"
   },
   {
     "bank_name": "HSBC",
@@ -951,7 +951,7 @@
     "transaction_type": "bills_sell",
     "rate": 26.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212808"
+    "scraped_at": "2026-12-19T11:34:43.973148"
   },
   {
     "bank_name": "HSBC",
@@ -960,7 +960,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212811"
+    "scraped_at": "2026-12-19T11:34:43.973151"
   },
   {
     "bank_name": "HSBC",
@@ -969,7 +969,7 @@
     "transaction_type": "tt_sell",
     "rate": 26.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212814"
+    "scraped_at": "2026-12-19T11:34:43.973154"
   },
   {
     "bank_name": "HSBC",
@@ -978,7 +978,7 @@
     "transaction_type": "bills_buy",
     "rate": 23.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212837"
+    "scraped_at": "2026-12-19T11:34:43.973177"
   },
   {
     "bank_name": "HSBC",
@@ -987,7 +987,7 @@
     "transaction_type": "bills_sell",
     "rate": 25.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212840"
+    "scraped_at": "2026-12-19T11:34:43.973180"
   },
   {
     "bank_name": "HSBC",
@@ -996,7 +996,7 @@
     "transaction_type": "tt_buy",
     "rate": 23.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212843"
+    "scraped_at": "2026-12-19T11:34:43.973183"
   },
   {
     "bank_name": "HSBC",
@@ -1005,7 +1005,7 @@
     "transaction_type": "tt_sell",
     "rate": 25.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212846"
+    "scraped_at": "2026-12-19T11:34:43.973185"
   },
   {
     "bank_name": "HSBC",
@@ -1014,7 +1014,7 @@
     "transaction_type": "cash_buy",
     "rate": 23.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212849"
+    "scraped_at": "2026-12-19T11:34:43.973188"
   },
   {
     "bank_name": "HSBC",
@@ -1023,7 +1023,7 @@
     "transaction_type": "cash_sell",
     "rate": 25.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212851"
+    "scraped_at": "2026-12-19T11:34:43.973191"
   },
   {
     "bank_name": "HSBC",
@@ -1032,7 +1032,7 @@
     "transaction_type": "bills_buy",
     "rate": 8.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212870"
+    "scraped_at": "2026-12-19T11:34:43.973209"
   },
   {
     "bank_name": "HSBC",
@@ -1041,7 +1041,7 @@
     "transaction_type": "bills_sell",
     "rate": 8.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212873"
+    "scraped_at": "2026-12-19T11:34:43.973213"
   },
   {
     "bank_name": "HSBC",
@@ -1050,7 +1050,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212875"
+    "scraped_at": "2026-12-19T11:34:43.973215"
   },
   {
     "bank_name": "HSBC",
@@ -1059,7 +1059,7 @@
     "transaction_type": "tt_sell",
     "rate": 8.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212878"
+    "scraped_at": "2026-12-19T11:34:43.973218"
   },
   {
     "bank_name": "HSBC",
@@ -1068,7 +1068,7 @@
     "transaction_type": "cash_buy",
     "rate": 8.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212881"
+    "scraped_at": "2026-12-19T11:34:43.973221"
   },
   {
     "bank_name": "HSBC",
@@ -1077,7 +1077,7 @@
     "transaction_type": "cash_sell",
     "rate": 8.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:03.212883"
+    "scraped_at": "2026-12-19T11:34:43.973223"
   },
   {
     "bank_name": "ICICI",
@@ -1086,7 +1086,7 @@
     "transaction_type": "tt_buy",
     "rate": 90.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446008"
+    "scraped_at": "2026-12-19T11:34:51.842140"
   },
   {
     "bank_name": "ICICI",
@@ -1095,7 +1095,7 @@
     "transaction_type": "tt_sell",
     "rate": 90.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446018"
+    "scraped_at": "2026-12-19T11:34:51.842151"
   },
   {
     "bank_name": "ICICI",
@@ -1104,7 +1104,7 @@
     "transaction_type": "card_buy",
     "rate": 90.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446022"
+    "scraped_at": "2026-12-19T11:34:51.842155"
   },
   {
     "bank_name": "ICICI",
@@ -1113,7 +1113,7 @@
     "transaction_type": "card_sell",
     "rate": 90.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446026"
+    "scraped_at": "2026-12-19T11:34:51.842158"
   },
   {
     "bank_name": "ICICI",
@@ -1122,7 +1122,7 @@
     "transaction_type": "tt_buy",
     "rate": 96.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446060"
+    "scraped_at": "2026-12-19T11:34:51.842198"
   },
   {
     "bank_name": "ICICI",
@@ -1131,7 +1131,7 @@
     "transaction_type": "tt_sell",
     "rate": 96.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446064"
+    "scraped_at": "2026-12-19T11:34:51.842202"
   },
   {
     "bank_name": "ICICI",
@@ -1140,7 +1140,7 @@
     "transaction_type": "card_buy",
     "rate": 96.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446067"
+    "scraped_at": "2026-12-19T11:34:51.842205"
   },
   {
     "bank_name": "ICICI",
@@ -1149,7 +1149,7 @@
     "transaction_type": "card_sell",
     "rate": 96.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446074"
+    "scraped_at": "2026-12-19T11:34:51.842208"
   },
   {
     "bank_name": "ICICI",
@@ -1158,7 +1158,7 @@
     "transaction_type": "tt_buy",
     "rate": 115.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446100"
+    "scraped_at": "2026-12-19T11:34:51.842238"
   },
   {
     "bank_name": "ICICI",
@@ -1167,7 +1167,7 @@
     "transaction_type": "tt_sell",
     "rate": 115.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446104"
+    "scraped_at": "2026-12-19T11:34:51.842242"
   },
   {
     "bank_name": "ICICI",
@@ -1176,7 +1176,7 @@
     "transaction_type": "card_buy",
     "rate": 115.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446109"
+    "scraped_at": "2026-12-19T11:34:51.842247"
   },
   {
     "bank_name": "ICICI",
@@ -1185,7 +1185,7 @@
     "transaction_type": "card_sell",
     "rate": 115.27,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446113"
+    "scraped_at": "2026-12-19T11:34:51.842250"
   },
   {
     "bank_name": "ICICI",
@@ -1194,7 +1194,7 @@
     "transaction_type": "tt_buy",
     "rate": 58.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446137"
+    "scraped_at": "2026-12-19T11:34:51.842274"
   },
   {
     "bank_name": "ICICI",
@@ -1203,7 +1203,7 @@
     "transaction_type": "tt_sell",
     "rate": 58.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446141"
+    "scraped_at": "2026-12-19T11:34:51.842277"
   },
   {
     "bank_name": "ICICI",
@@ -1212,7 +1212,7 @@
     "transaction_type": "card_buy",
     "rate": 57.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446144"
+    "scraped_at": "2026-12-19T11:34:51.842281"
   },
   {
     "bank_name": "ICICI",
@@ -1221,7 +1221,7 @@
     "transaction_type": "card_sell",
     "rate": 58.07,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446146"
+    "scraped_at": "2026-12-19T11:34:51.842283"
   },
   {
     "bank_name": "ICICI",
@@ -1230,7 +1230,7 @@
     "transaction_type": "tt_buy",
     "rate": 62.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446169"
+    "scraped_at": "2026-12-19T11:34:51.842306"
   },
   {
     "bank_name": "ICICI",
@@ -1239,7 +1239,7 @@
     "transaction_type": "tt_sell",
     "rate": 62.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446172"
+    "scraped_at": "2026-12-19T11:34:51.842310"
   },
   {
     "bank_name": "ICICI",
@@ -1248,7 +1248,7 @@
     "transaction_type": "card_buy",
     "rate": 62.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446175"
+    "scraped_at": "2026-12-19T11:34:51.842313"
   },
   {
     "bank_name": "ICICI",
@@ -1257,7 +1257,7 @@
     "transaction_type": "card_sell",
     "rate": 62.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446177"
+    "scraped_at": "2026-12-19T11:34:51.842315"
   },
   {
     "bank_name": "ICICI",
@@ -1266,7 +1266,7 @@
     "transaction_type": "tt_buy",
     "rate": 69.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446199"
+    "scraped_at": "2026-12-19T11:34:51.842340"
   },
   {
     "bank_name": "ICICI",
@@ -1275,7 +1275,7 @@
     "transaction_type": "tt_sell",
     "rate": 69.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446202"
+    "scraped_at": "2026-12-19T11:34:51.842343"
   },
   {
     "bank_name": "ICICI",
@@ -1284,7 +1284,7 @@
     "transaction_type": "card_buy",
     "rate": 68.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446205"
+    "scraped_at": "2026-12-19T11:34:51.842346"
   },
   {
     "bank_name": "ICICI",
@@ -1293,7 +1293,7 @@
     "transaction_type": "card_sell",
     "rate": 69.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446208"
+    "scraped_at": "2026-12-19T11:34:51.842349"
   },
   {
     "bank_name": "ICICI",
@@ -1302,7 +1302,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.5569,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446229"
+    "scraped_at": "2026-12-19T11:34:51.842393"
   },
   {
     "bank_name": "ICICI",
@@ -1311,7 +1311,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.5569,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446232"
+    "scraped_at": "2026-12-19T11:34:51.842397"
   },
   {
     "bank_name": "ICICI",
@@ -1320,7 +1320,7 @@
     "transaction_type": "card_buy",
     "rate": 0.5466,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446235"
+    "scraped_at": "2026-12-19T11:34:51.842400"
   },
   {
     "bank_name": "ICICI",
@@ -1329,7 +1329,7 @@
     "transaction_type": "card_sell",
     "rate": 0.5569,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446238"
+    "scraped_at": "2026-12-19T11:34:51.842403"
   },
   {
     "bank_name": "ICICI",
@@ -1338,7 +1338,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446259"
+    "scraped_at": "2026-12-19T11:34:51.842427"
   },
   {
     "bank_name": "ICICI",
@@ -1347,7 +1347,7 @@
     "transaction_type": "tt_sell",
     "rate": 24.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446262"
+    "scraped_at": "2026-12-19T11:34:51.842430"
   },
   {
     "bank_name": "ICICI",
@@ -1356,7 +1356,7 @@
     "transaction_type": "card_buy",
     "rate": 24.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446264"
+    "scraped_at": "2026-12-19T11:34:51.842433"
   },
   {
     "bank_name": "ICICI",
@@ -1365,7 +1365,7 @@
     "transaction_type": "card_sell",
     "rate": 24.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446267"
+    "scraped_at": "2026-12-19T11:34:51.842436"
   },
   {
     "bank_name": "ICICI",
@@ -1374,7 +1374,7 @@
     "transaction_type": "tt_buy",
     "rate": 104.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446287"
+    "scraped_at": "2026-12-19T11:34:51.842457"
   },
   {
     "bank_name": "ICICI",
@@ -1383,7 +1383,7 @@
     "transaction_type": "tt_sell",
     "rate": 104.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446290"
+    "scraped_at": "2026-12-19T11:34:51.842461"
   },
   {
     "bank_name": "ICICI",
@@ -1392,7 +1392,7 @@
     "transaction_type": "card_buy",
     "rate": 104.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446293"
+    "scraped_at": "2026-12-19T11:34:51.842463"
   },
   {
     "bank_name": "ICICI",
@@ -1401,7 +1401,7 @@
     "transaction_type": "card_sell",
     "rate": 104.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446296"
+    "scraped_at": "2026-12-19T11:34:51.842466"
   },
   {
     "bank_name": "ICICI",
@@ -1410,7 +1410,7 @@
     "transaction_type": "tt_buy",
     "rate": 23.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446331"
+    "scraped_at": "2026-12-19T11:34:51.842486"
   },
   {
     "bank_name": "ICICI",
@@ -1419,7 +1419,7 @@
     "transaction_type": "tt_sell",
     "rate": 23.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446334"
+    "scraped_at": "2026-12-19T11:34:51.842489"
   },
   {
     "bank_name": "ICICI",
@@ -1428,7 +1428,7 @@
     "transaction_type": "card_buy",
     "rate": 23.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446337"
+    "scraped_at": "2026-12-19T11:34:51.842492"
   },
   {
     "bank_name": "ICICI",
@@ -1437,7 +1437,7 @@
     "transaction_type": "card_sell",
     "rate": 23.74,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446340"
+    "scraped_at": "2026-12-19T11:34:51.842495"
   },
   {
     "bank_name": "ICICI",
@@ -1446,7 +1446,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446364"
+    "scraped_at": "2026-12-19T11:34:51.842515"
   },
   {
     "bank_name": "ICICI",
@@ -1455,7 +1455,7 @@
     "transaction_type": "tt_sell",
     "rate": 24.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446367"
+    "scraped_at": "2026-12-19T11:34:51.842518"
   },
   {
     "bank_name": "ICICI",
@@ -1464,7 +1464,7 @@
     "transaction_type": "card_buy",
     "rate": 22.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446370"
+    "scraped_at": "2026-12-19T11:34:51.842521"
   },
   {
     "bank_name": "ICICI",
@@ -1473,7 +1473,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446404"
+    "scraped_at": "2026-12-19T11:34:51.842548"
   },
   {
     "bank_name": "ICICI",
@@ -1482,7 +1482,7 @@
     "transaction_type": "tt_sell",
     "rate": 8.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446407"
+    "scraped_at": "2026-12-19T11:34:51.842551"
   },
   {
     "bank_name": "ICICI",
@@ -1491,7 +1491,7 @@
     "transaction_type": "card_sell",
     "rate": 8.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446414"
+    "scraped_at": "2026-12-19T11:34:51.842557"
   },
   {
     "bank_name": "ICICI",
@@ -1500,7 +1500,7 @@
     "transaction_type": "tt_buy",
     "rate": 12.76,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446440"
+    "scraped_at": "2026-12-19T11:34:51.842583"
   },
   {
     "bank_name": "ICICI",
@@ -1509,7 +1509,7 @@
     "transaction_type": "tt_sell",
     "rate": 12.76,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446443"
+    "scraped_at": "2026-12-19T11:34:51.842586"
   },
   {
     "bank_name": "ICICI",
@@ -1518,7 +1518,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446470"
+    "scraped_at": "2026-12-19T11:34:51.842612"
   },
   {
     "bank_name": "ICICI",
@@ -1527,7 +1527,7 @@
     "transaction_type": "tt_sell",
     "rate": 8.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446473"
+    "scraped_at": "2026-12-19T11:34:51.842615"
   },
   {
     "bank_name": "ICICI",
@@ -1536,7 +1536,7 @@
     "transaction_type": "tt_buy",
     "rate": 48.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446498"
+    "scraped_at": "2026-12-19T11:34:51.842640"
   },
   {
     "bank_name": "ICICI",
@@ -1545,7 +1545,7 @@
     "transaction_type": "tt_sell",
     "rate": 48.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446501"
+    "scraped_at": "2026-12-19T11:34:51.842644"
   },
   {
     "bank_name": "ICICI",
@@ -1554,7 +1554,7 @@
     "transaction_type": "card_sell",
     "rate": 47.64,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446507"
+    "scraped_at": "2026-12-19T11:34:51.842649"
   },
   {
     "bank_name": "ICICI",
@@ -1563,7 +1563,7 @@
     "transaction_type": "tt_buy",
     "rate": 11.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446532"
+    "scraped_at": "2026-12-19T11:34:51.842670"
   },
   {
     "bank_name": "ICICI",
@@ -1572,7 +1572,7 @@
     "transaction_type": "tt_sell",
     "rate": 11.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446535"
+    "scraped_at": "2026-12-19T11:34:51.842673"
   },
   {
     "bank_name": "ICICI",
@@ -1581,7 +1581,7 @@
     "transaction_type": "card_buy",
     "rate": 11.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446538"
+    "scraped_at": "2026-12-19T11:34:51.842676"
   },
   {
     "bank_name": "ICICI",
@@ -1590,7 +1590,7 @@
     "transaction_type": "card_sell",
     "rate": 11.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446541"
+    "scraped_at": "2026-12-19T11:34:51.842681"
   },
   {
     "bank_name": "ICICI",
@@ -1599,7 +1599,7 @@
     "transaction_type": "tt_buy",
     "rate": 283.76,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446561"
+    "scraped_at": "2026-12-19T11:34:51.842702"
   },
   {
     "bank_name": "ICICI",
@@ -1608,7 +1608,7 @@
     "transaction_type": "tt_sell",
     "rate": 283.76,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446564"
+    "scraped_at": "2026-12-19T11:34:51.842705"
   },
   {
     "bank_name": "ICICI",
@@ -1617,7 +1617,7 @@
     "transaction_type": "card_buy",
     "rate": 270.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446567"
+    "scraped_at": "2026-12-19T11:34:51.842708"
   },
   {
     "bank_name": "ICICI",
@@ -1626,7 +1626,7 @@
     "transaction_type": "tt_buy",
     "rate": 2.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446590"
+    "scraped_at": "2026-12-19T11:34:51.842731"
   },
   {
     "bank_name": "ICICI",
@@ -1635,7 +1635,7 @@
     "transaction_type": "tt_sell",
     "rate": 2.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446593"
+    "scraped_at": "2026-12-19T11:34:51.842734"
   },
   {
     "bank_name": "ICICI",
@@ -1644,7 +1644,7 @@
     "transaction_type": "card_buy",
     "rate": 2.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446596"
+    "scraped_at": "2026-12-19T11:34:51.842737"
   },
   {
     "bank_name": "ICICI",
@@ -1653,7 +1653,7 @@
     "transaction_type": "card_sell",
     "rate": 2.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446599"
+    "scraped_at": "2026-12-19T11:34:51.842740"
   },
   {
     "bank_name": "ICICI",
@@ -1662,7 +1662,7 @@
     "transaction_type": "tt_buy",
     "rate": 4.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446619"
+    "scraped_at": "2026-12-19T11:34:51.842760"
   },
   {
     "bank_name": "ICICI",
@@ -1671,7 +1671,7 @@
     "transaction_type": "tt_sell",
     "rate": 4.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446622"
+    "scraped_at": "2026-12-19T11:34:51.842764"
   },
   {
     "bank_name": "ICICI",
@@ -1680,7 +1680,7 @@
     "transaction_type": "card_sell",
     "rate": 4.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446628"
+    "scraped_at": "2026-12-19T11:34:51.842769"
   },
   {
     "bank_name": "ICICI",
@@ -1689,7 +1689,7 @@
     "transaction_type": "tt_buy",
     "rate": 232.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446647"
+    "scraped_at": "2026-12-19T11:34:51.842789"
   },
   {
     "bank_name": "ICICI",
@@ -1698,7 +1698,7 @@
     "transaction_type": "tt_sell",
     "rate": 232.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446650"
+    "scraped_at": "2026-12-19T11:34:51.842792"
   },
   {
     "bank_name": "ICICI",
@@ -1707,7 +1707,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.0655,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446674"
+    "scraped_at": "2026-12-19T11:34:51.842817"
   },
   {
     "bank_name": "ICICI",
@@ -1716,7 +1716,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.0655,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446677"
+    "scraped_at": "2026-12-19T11:34:51.842819"
   },
   {
     "bank_name": "ICICI",
@@ -1725,7 +1725,7 @@
     "transaction_type": "tt_buy",
     "rate": 13.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446701"
+    "scraped_at": "2026-12-19T11:34:51.842845"
   },
   {
     "bank_name": "ICICI",
@@ -1734,7 +1734,7 @@
     "transaction_type": "tt_sell",
     "rate": 13.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446704"
+    "scraped_at": "2026-12-19T11:34:51.842848"
   },
   {
     "bank_name": "ICICI",
@@ -1743,7 +1743,7 @@
     "transaction_type": "tt_buy",
     "rate": 21.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446728"
+    "scraped_at": "2026-12-19T11:34:51.842872"
   },
   {
     "bank_name": "ICICI",
@@ -1752,7 +1752,7 @@
     "transaction_type": "tt_sell",
     "rate": 21.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446731"
+    "scraped_at": "2026-12-19T11:34:51.842875"
   },
   {
     "bank_name": "ICICI",
@@ -1761,7 +1761,7 @@
     "transaction_type": "tt_buy",
     "rate": 236.86,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446756"
+    "scraped_at": "2026-12-19T11:34:51.842900"
   },
   {
     "bank_name": "ICICI",
@@ -1770,7 +1770,7 @@
     "transaction_type": "tt_sell",
     "rate": 236.86,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446759"
+    "scraped_at": "2026-12-19T11:34:51.842903"
   },
   {
     "bank_name": "ICICI",
@@ -1779,7 +1779,7 @@
     "transaction_type": "tt_buy",
     "rate": 21.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446784"
+    "scraped_at": "2026-12-19T11:34:51.842930"
   },
   {
     "bank_name": "ICICI",
@@ -1788,7 +1788,7 @@
     "transaction_type": "tt_sell",
     "rate": 21.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:05:14.446787"
+    "scraped_at": "2026-12-19T11:34:51.842933"
   },
   {
     "bank_name": "KOTAK",
@@ -1797,7 +1797,7 @@
     "transaction_type": "cash_buy",
     "rate": 89.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711727"
+    "scraped_at": "2026-12-19T11:40:19.228381"
   },
   {
     "bank_name": "KOTAK",
@@ -1806,7 +1806,7 @@
     "transaction_type": "card_buy",
     "rate": 90.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711737"
+    "scraped_at": "2026-12-19T11:40:19.228394"
   },
   {
     "bank_name": "KOTAK",
@@ -1815,7 +1815,7 @@
     "transaction_type": "bills_buy",
     "rate": 89.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711742"
+    "scraped_at": "2026-12-19T11:40:19.228399"
   },
   {
     "bank_name": "KOTAK",
@@ -1824,7 +1824,7 @@
     "transaction_type": "tt_buy",
     "rate": 90.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711747"
+    "scraped_at": "2026-12-19T11:40:19.228403"
   },
   {
     "bank_name": "KOTAK",
@@ -1833,7 +1833,7 @@
     "transaction_type": "cash_buy",
     "rate": 102.78,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711799"
+    "scraped_at": "2026-12-19T11:40:19.228458"
   },
   {
     "bank_name": "KOTAK",
@@ -1842,7 +1842,7 @@
     "transaction_type": "card_buy",
     "rate": 103.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711803"
+    "scraped_at": "2026-12-19T11:40:19.228462"
   },
   {
     "bank_name": "KOTAK",
@@ -1851,7 +1851,7 @@
     "transaction_type": "bills_buy",
     "rate": 101.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711807"
+    "scraped_at": "2026-12-19T11:40:19.228465"
   },
   {
     "bank_name": "KOTAK",
@@ -1860,7 +1860,7 @@
     "transaction_type": "tt_buy",
     "rate": 103.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711810"
+    "scraped_at": "2026-12-19T11:40:19.228469"
   },
   {
     "bank_name": "KOTAK",
@@ -1869,7 +1869,7 @@
     "transaction_type": "cash_buy",
     "rate": 61.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711853"
+    "scraped_at": "2026-12-19T11:40:19.228512"
   },
   {
     "bank_name": "KOTAK",
@@ -1878,7 +1878,7 @@
     "transaction_type": "card_buy",
     "rate": 62.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711857"
+    "scraped_at": "2026-12-19T11:40:19.228515"
   },
   {
     "bank_name": "KOTAK",
@@ -1887,7 +1887,7 @@
     "transaction_type": "bills_buy",
     "rate": 60.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711860"
+    "scraped_at": "2026-12-19T11:40:19.228519"
   },
   {
     "bank_name": "KOTAK",
@@ -1896,7 +1896,7 @@
     "transaction_type": "tt_buy",
     "rate": 62.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711864"
+    "scraped_at": "2026-12-19T11:40:19.228522"
   },
   {
     "bank_name": "KOTAK",
@@ -1905,7 +1905,7 @@
     "transaction_type": "cash_buy",
     "rate": 114.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711905"
+    "scraped_at": "2026-12-19T11:40:19.228563"
   },
   {
     "bank_name": "KOTAK",
@@ -1914,7 +1914,7 @@
     "transaction_type": "card_buy",
     "rate": 114.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711908"
+    "scraped_at": "2026-12-19T11:40:19.228566"
   },
   {
     "bank_name": "KOTAK",
@@ -1923,7 +1923,7 @@
     "transaction_type": "bills_buy",
     "rate": 113.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711911"
+    "scraped_at": "2026-12-19T11:40:19.228569"
   },
   {
     "bank_name": "KOTAK",
@@ -1932,7 +1932,7 @@
     "transaction_type": "tt_buy",
     "rate": 115.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711915"
+    "scraped_at": "2026-12-19T11:40:19.228572"
   },
   {
     "bank_name": "KOTAK",
@@ -1941,7 +1941,7 @@
     "transaction_type": "cash_buy",
     "rate": 24.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711954"
+    "scraped_at": "2026-12-19T11:40:19.228612"
   },
   {
     "bank_name": "KOTAK",
@@ -1950,7 +1950,7 @@
     "transaction_type": "card_buy",
     "rate": 24.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711957"
+    "scraped_at": "2026-12-19T11:40:19.228615"
   },
   {
     "bank_name": "KOTAK",
@@ -1959,7 +1959,7 @@
     "transaction_type": "bills_buy",
     "rate": 23.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711960"
+    "scraped_at": "2026-12-19T11:40:19.228618"
   },
   {
     "bank_name": "KOTAK",
@@ -1968,7 +1968,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.711964"
+    "scraped_at": "2026-12-19T11:40:19.228621"
   },
   {
     "bank_name": "KOTAK",
@@ -1977,7 +1977,7 @@
     "transaction_type": "cash_buy",
     "rate": 0.5414,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712002"
+    "scraped_at": "2026-12-19T11:40:19.228662"
   },
   {
     "bank_name": "KOTAK",
@@ -1986,7 +1986,7 @@
     "transaction_type": "card_buy",
     "rate": 0.5463,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712006"
+    "scraped_at": "2026-12-19T11:40:19.228665"
   },
   {
     "bank_name": "KOTAK",
@@ -1995,7 +1995,7 @@
     "transaction_type": "bills_buy",
     "rate": 0.5332,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712009"
+    "scraped_at": "2026-12-19T11:40:19.228668"
   },
   {
     "bank_name": "KOTAK",
@@ -2004,7 +2004,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.5523,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712013"
+    "scraped_at": "2026-12-19T11:40:19.228672"
   },
   {
     "bank_name": "KOTAK",
@@ -2013,7 +2013,7 @@
     "transaction_type": "cash_buy",
     "rate": 11.31,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712053"
+    "scraped_at": "2026-12-19T11:40:19.228711"
   },
   {
     "bank_name": "KOTAK",
@@ -2022,7 +2022,7 @@
     "transaction_type": "card_buy",
     "rate": 11.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712057"
+    "scraped_at": "2026-12-19T11:40:19.228715"
   },
   {
     "bank_name": "KOTAK",
@@ -2031,7 +2031,7 @@
     "transaction_type": "bills_buy",
     "rate": 11.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712060"
+    "scraped_at": "2026-12-19T11:40:19.228718"
   },
   {
     "bank_name": "KOTAK",
@@ -2040,7 +2040,7 @@
     "transaction_type": "tt_buy",
     "rate": 11.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712063"
+    "scraped_at": "2026-12-19T11:40:19.228722"
   },
   {
     "bank_name": "KOTAK",
@@ -2049,7 +2049,7 @@
     "transaction_type": "cash_buy",
     "rate": 8.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712102"
+    "scraped_at": "2026-12-19T11:40:19.228761"
   },
   {
     "bank_name": "KOTAK",
@@ -2058,7 +2058,7 @@
     "transaction_type": "card_buy",
     "rate": 8.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712105"
+    "scraped_at": "2026-12-19T11:40:19.228764"
   },
   {
     "bank_name": "KOTAK",
@@ -2067,7 +2067,7 @@
     "transaction_type": "bills_buy",
     "rate": 8.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712108"
+    "scraped_at": "2026-12-19T11:40:19.228767"
   },
   {
     "bank_name": "KOTAK",
@@ -2076,7 +2076,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712111"
+    "scraped_at": "2026-12-19T11:40:19.228771"
   },
   {
     "bank_name": "KOTAK",
@@ -2085,7 +2085,7 @@
     "transaction_type": "cash_buy",
     "rate": 4.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712151"
+    "scraped_at": "2026-12-19T11:40:19.228809"
   },
   {
     "bank_name": "KOTAK",
@@ -2094,7 +2094,7 @@
     "transaction_type": "card_buy",
     "rate": 4.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712154"
+    "scraped_at": "2026-12-19T11:40:19.228812"
   },
   {
     "bank_name": "KOTAK",
@@ -2103,7 +2103,7 @@
     "transaction_type": "bills_buy",
     "rate": 4.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712157"
+    "scraped_at": "2026-12-19T11:40:19.228816"
   },
   {
     "bank_name": "KOTAK",
@@ -2112,7 +2112,7 @@
     "transaction_type": "tt_buy",
     "rate": 5.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712160"
+    "scraped_at": "2026-12-19T11:40:19.228819"
   },
   {
     "bank_name": "KOTAK",
@@ -2121,7 +2121,7 @@
     "transaction_type": "cash_buy",
     "rate": 23.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712200"
+    "scraped_at": "2026-12-19T11:40:19.228857"
   },
   {
     "bank_name": "KOTAK",
@@ -2130,7 +2130,7 @@
     "transaction_type": "card_buy",
     "rate": 23.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712203"
+    "scraped_at": "2026-12-19T11:40:19.228860"
   },
   {
     "bank_name": "KOTAK",
@@ -2139,7 +2139,7 @@
     "transaction_type": "bills_buy",
     "rate": 23.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712206"
+    "scraped_at": "2026-12-19T11:40:19.228863"
   },
   {
     "bank_name": "KOTAK",
@@ -2148,7 +2148,7 @@
     "transaction_type": "tt_buy",
     "rate": 23.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712209"
+    "scraped_at": "2026-12-19T11:40:19.228866"
   },
   {
     "bank_name": "KOTAK",
@@ -2157,7 +2157,7 @@
     "transaction_type": "cash_buy",
     "rate": 56.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712249"
+    "scraped_at": "2026-12-19T11:40:19.228904"
   },
   {
     "bank_name": "KOTAK",
@@ -2166,7 +2166,7 @@
     "transaction_type": "card_buy",
     "rate": 57.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712252"
+    "scraped_at": "2026-12-19T11:40:19.228908"
   },
   {
     "bank_name": "KOTAK",
@@ -2175,7 +2175,7 @@
     "transaction_type": "bills_buy",
     "rate": 56.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712255"
+    "scraped_at": "2026-12-19T11:40:19.228911"
   },
   {
     "bank_name": "KOTAK",
@@ -2184,7 +2184,7 @@
     "transaction_type": "tt_buy",
     "rate": 57.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712258"
+    "scraped_at": "2026-12-19T11:40:19.228914"
   },
   {
     "bank_name": "KOTAK",
@@ -2193,7 +2193,7 @@
     "transaction_type": "cash_buy",
     "rate": 47.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712298"
+    "scraped_at": "2026-12-19T11:40:19.228952"
   },
   {
     "bank_name": "KOTAK",
@@ -2202,7 +2202,7 @@
     "transaction_type": "card_buy",
     "rate": 47.52,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712301"
+    "scraped_at": "2026-12-19T11:40:19.228955"
   },
   {
     "bank_name": "KOTAK",
@@ -2211,7 +2211,7 @@
     "transaction_type": "bills_buy",
     "rate": 46.88,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712304"
+    "scraped_at": "2026-12-19T11:40:19.228958"
   },
   {
     "bank_name": "KOTAK",
@@ -2220,7 +2220,7 @@
     "transaction_type": "tt_buy",
     "rate": 48.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712307"
+    "scraped_at": "2026-12-19T11:40:19.228961"
   },
   {
     "bank_name": "KOTAK",
@@ -2229,7 +2229,7 @@
     "transaction_type": "cash_buy",
     "rate": 12.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712367"
+    "scraped_at": "2026-12-19T11:40:19.229000"
   },
   {
     "bank_name": "KOTAK",
@@ -2238,7 +2238,7 @@
     "transaction_type": "card_buy",
     "rate": 12.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712370"
+    "scraped_at": "2026-12-19T11:40:19.229003"
   },
   {
     "bank_name": "KOTAK",
@@ -2247,7 +2247,7 @@
     "transaction_type": "bills_buy",
     "rate": 12.17,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712373"
+    "scraped_at": "2026-12-19T11:40:19.229006"
   },
   {
     "bank_name": "KOTAK",
@@ -2256,7 +2256,7 @@
     "transaction_type": "tt_buy",
     "rate": 12.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712377"
+    "scraped_at": "2026-12-19T11:40:19.229009"
   },
   {
     "bank_name": "KOTAK",
@@ -2265,7 +2265,7 @@
     "transaction_type": "cash_buy",
     "rate": 68.88,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712418"
+    "scraped_at": "2026-12-19T11:40:19.229047"
   },
   {
     "bank_name": "KOTAK",
@@ -2274,7 +2274,7 @@
     "transaction_type": "card_buy",
     "rate": 69.26,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712421"
+    "scraped_at": "2026-12-19T11:40:19.229051"
   },
   {
     "bank_name": "KOTAK",
@@ -2283,7 +2283,7 @@
     "transaction_type": "bills_buy",
     "rate": 68.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712424"
+    "scraped_at": "2026-12-19T11:40:19.229054"
   },
   {
     "bank_name": "KOTAK",
@@ -2292,7 +2292,7 @@
     "transaction_type": "tt_buy",
     "rate": 69.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712428"
+    "scraped_at": "2026-12-19T11:40:19.229058"
   },
   {
     "bank_name": "KOTAK",
@@ -2301,7 +2301,7 @@
     "transaction_type": "cash_buy",
     "rate": 95.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712466"
+    "scraped_at": "2026-12-19T11:40:19.229095"
   },
   {
     "bank_name": "KOTAK",
@@ -2310,7 +2310,7 @@
     "transaction_type": "card_buy",
     "rate": 95.79,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712470"
+    "scraped_at": "2026-12-19T11:40:19.229098"
   },
   {
     "bank_name": "KOTAK",
@@ -2319,7 +2319,7 @@
     "transaction_type": "bills_buy",
     "rate": 94.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712473"
+    "scraped_at": "2026-12-19T11:40:19.229101"
   },
   {
     "bank_name": "KOTAK",
@@ -2328,7 +2328,7 @@
     "transaction_type": "tt_buy",
     "rate": 96.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712477"
+    "scraped_at": "2026-12-19T11:40:19.229105"
   },
   {
     "bank_name": "KOTAK",
@@ -2337,7 +2337,7 @@
     "transaction_type": "cash_buy",
     "rate": 12.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712515"
+    "scraped_at": "2026-12-19T11:40:19.229142"
   },
   {
     "bank_name": "KOTAK",
@@ -2346,7 +2346,7 @@
     "transaction_type": "card_buy",
     "rate": 12.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712519"
+    "scraped_at": "2026-12-19T11:40:19.229145"
   },
   {
     "bank_name": "KOTAK",
@@ -2355,7 +2355,7 @@
     "transaction_type": "bills_buy",
     "rate": 12.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712522"
+    "scraped_at": "2026-12-19T11:40:19.229148"
   },
   {
     "bank_name": "KOTAK",
@@ -2364,7 +2364,7 @@
     "transaction_type": "tt_buy",
     "rate": 13.27,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712525"
+    "scraped_at": "2026-12-19T11:40:19.229151"
   },
   {
     "bank_name": "KOTAK",
@@ -2373,7 +2373,7 @@
     "transaction_type": "cash_buy",
     "rate": 212.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712563"
+    "scraped_at": "2026-12-19T11:40:19.229189"
   },
   {
     "bank_name": "KOTAK",
@@ -2382,7 +2382,7 @@
     "transaction_type": "card_buy",
     "rate": 214.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712567"
+    "scraped_at": "2026-12-19T11:40:19.229193"
   },
   {
     "bank_name": "KOTAK",
@@ -2391,7 +2391,7 @@
     "transaction_type": "bills_buy",
     "rate": 216.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712570"
+    "scraped_at": "2026-12-19T11:40:19.229196"
   },
   {
     "bank_name": "KOTAK",
@@ -2400,7 +2400,7 @@
     "transaction_type": "tt_buy",
     "rate": 216.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712573"
+    "scraped_at": "2026-12-19T11:40:19.229199"
   },
   {
     "bank_name": "KOTAK",
@@ -2409,7 +2409,7 @@
     "transaction_type": "cash_buy",
     "rate": 208.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712611"
+    "scraped_at": "2026-12-19T11:40:19.229237"
   },
   {
     "bank_name": "KOTAK",
@@ -2418,7 +2418,7 @@
     "transaction_type": "card_buy",
     "rate": 209.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712614"
+    "scraped_at": "2026-12-19T11:40:19.229240"
   },
   {
     "bank_name": "KOTAK",
@@ -2427,7 +2427,7 @@
     "transaction_type": "bills_buy",
     "rate": 211.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712617"
+    "scraped_at": "2026-12-19T11:40:19.229243"
   },
   {
     "bank_name": "KOTAK",
@@ -2436,7 +2436,7 @@
     "transaction_type": "tt_buy",
     "rate": 211.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712620"
+    "scraped_at": "2026-12-19T11:40:19.229246"
   },
   {
     "bank_name": "KOTAK",
@@ -2445,7 +2445,7 @@
     "transaction_type": "cash_buy",
     "rate": 2.52,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712657"
+    "scraped_at": "2026-12-19T11:40:19.229284"
   },
   {
     "bank_name": "KOTAK",
@@ -2454,7 +2454,7 @@
     "transaction_type": "card_buy",
     "rate": 2.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712660"
+    "scraped_at": "2026-12-19T11:40:19.229288"
   },
   {
     "bank_name": "KOTAK",
@@ -2463,7 +2463,7 @@
     "transaction_type": "bills_buy",
     "rate": 2.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712663"
+    "scraped_at": "2026-12-19T11:40:19.229291"
   },
   {
     "bank_name": "KOTAK",
@@ -2472,7 +2472,7 @@
     "transaction_type": "tt_buy",
     "rate": 2.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712666"
+    "scraped_at": "2026-12-19T11:40:19.229294"
   },
   {
     "bank_name": "KOTAK",
@@ -2481,7 +2481,7 @@
     "transaction_type": "cash_buy",
     "rate": 0.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712704"
+    "scraped_at": "2026-12-19T11:40:19.229333"
   },
   {
     "bank_name": "KOTAK",
@@ -2490,7 +2490,7 @@
     "transaction_type": "card_buy",
     "rate": 0.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712708"
+    "scraped_at": "2026-12-19T11:40:19.229337"
   },
   {
     "bank_name": "KOTAK",
@@ -2499,7 +2499,7 @@
     "transaction_type": "bills_buy",
     "rate": 284.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712711"
+    "scraped_at": "2026-12-19T11:40:19.229340"
   },
   {
     "bank_name": "KOTAK",
@@ -2508,7 +2508,7 @@
     "transaction_type": "tt_buy",
     "rate": 290.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712714"
+    "scraped_at": "2026-12-19T11:40:19.229343"
   },
   {
     "bank_name": "KOTAK",
@@ -2517,7 +2517,7 @@
     "transaction_type": "tt_sell",
     "rate": 93.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712866"
+    "scraped_at": "2026-12-19T11:40:19.229513"
   },
   {
     "bank_name": "KOTAK",
@@ -2526,7 +2526,7 @@
     "transaction_type": "bills_sell",
     "rate": 95.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712870"
+    "scraped_at": "2026-12-19T11:40:19.229517"
   },
   {
     "bank_name": "KOTAK",
@@ -2535,7 +2535,7 @@
     "transaction_type": "card_sell",
     "rate": 94.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712873"
+    "scraped_at": "2026-12-19T11:40:19.229521"
   },
   {
     "bank_name": "KOTAK",
@@ -2544,7 +2544,7 @@
     "transaction_type": "cash_sell",
     "rate": 95.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712876"
+    "scraped_at": "2026-12-19T11:40:19.229524"
   },
   {
     "bank_name": "KOTAK",
@@ -2553,7 +2553,7 @@
     "transaction_type": "tt_sell",
     "rate": 109.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712915"
+    "scraped_at": "2026-12-19T11:40:19.229564"
   },
   {
     "bank_name": "KOTAK",
@@ -2562,7 +2562,7 @@
     "transaction_type": "bills_sell",
     "rate": 111.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712918"
+    "scraped_at": "2026-12-19T11:40:19.229568"
   },
   {
     "bank_name": "KOTAK",
@@ -2571,7 +2571,7 @@
     "transaction_type": "card_sell",
     "rate": 109.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712921"
+    "scraped_at": "2026-12-19T11:40:19.229571"
   },
   {
     "bank_name": "KOTAK",
@@ -2580,7 +2580,7 @@
     "transaction_type": "cash_sell",
     "rate": 110.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712924"
+    "scraped_at": "2026-12-19T11:40:19.229574"
   },
   {
     "bank_name": "KOTAK",
@@ -2589,7 +2589,7 @@
     "transaction_type": "tt_sell",
     "rate": 65.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712962"
+    "scraped_at": "2026-12-19T11:40:19.229612"
   },
   {
     "bank_name": "KOTAK",
@@ -2598,7 +2598,7 @@
     "transaction_type": "bills_sell",
     "rate": 66.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712966"
+    "scraped_at": "2026-12-19T11:40:19.229615"
   },
   {
     "bank_name": "KOTAK",
@@ -2607,7 +2607,7 @@
     "transaction_type": "card_sell",
     "rate": 65.74,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712969"
+    "scraped_at": "2026-12-19T11:40:19.229618"
   },
   {
     "bank_name": "KOTAK",
@@ -2616,7 +2616,7 @@
     "transaction_type": "cash_sell",
     "rate": 66.13,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.712972"
+    "scraped_at": "2026-12-19T11:40:19.229621"
   },
   {
     "bank_name": "KOTAK",
@@ -2625,7 +2625,7 @@
     "transaction_type": "tt_sell",
     "rate": 120.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713009"
+    "scraped_at": "2026-12-19T11:40:19.229658"
   },
   {
     "bank_name": "KOTAK",
@@ -2634,7 +2634,7 @@
     "transaction_type": "bills_sell",
     "rate": 122.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713013"
+    "scraped_at": "2026-12-19T11:40:19.229662"
   },
   {
     "bank_name": "KOTAK",
@@ -2643,7 +2643,7 @@
     "transaction_type": "card_sell",
     "rate": 121.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713015"
+    "scraped_at": "2026-12-19T11:40:19.229664"
   },
   {
     "bank_name": "KOTAK",
@@ -2652,7 +2652,7 @@
     "transaction_type": "cash_sell",
     "rate": 121.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713018"
+    "scraped_at": "2026-12-19T11:40:19.229668"
   },
   {
     "bank_name": "KOTAK",
@@ -2661,7 +2661,7 @@
     "transaction_type": "tt_sell",
     "rate": 26.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713056"
+    "scraped_at": "2026-12-19T11:40:19.229705"
   },
   {
     "bank_name": "KOTAK",
@@ -2670,7 +2670,7 @@
     "transaction_type": "bills_sell",
     "rate": 27.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713060"
+    "scraped_at": "2026-12-19T11:40:19.229708"
   },
   {
     "bank_name": "KOTAK",
@@ -2679,7 +2679,7 @@
     "transaction_type": "card_sell",
     "rate": 25.78,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713063"
+    "scraped_at": "2026-12-19T11:40:19.229711"
   },
   {
     "bank_name": "KOTAK",
@@ -2688,7 +2688,7 @@
     "transaction_type": "cash_sell",
     "rate": 25.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713066"
+    "scraped_at": "2026-12-19T11:40:19.229714"
   },
   {
     "bank_name": "KOTAK",
@@ -2697,7 +2697,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.5911,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713111"
+    "scraped_at": "2026-12-19T11:40:19.229752"
   },
   {
     "bank_name": "KOTAK",
@@ -2706,7 +2706,7 @@
     "transaction_type": "bills_sell",
     "rate": 0.6102000000000001,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713115"
+    "scraped_at": "2026-12-19T11:40:19.229755"
   },
   {
     "bank_name": "KOTAK",
@@ -2715,7 +2715,7 @@
     "transaction_type": "card_sell",
     "rate": 0.5971,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713118"
+    "scraped_at": "2026-12-19T11:40:19.229758"
   },
   {
     "bank_name": "KOTAK",
@@ -2724,7 +2724,7 @@
     "transaction_type": "cash_sell",
     "rate": 0.602,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713121"
+    "scraped_at": "2026-12-19T11:40:19.229761"
   },
   {
     "bank_name": "KOTAK",
@@ -2733,7 +2733,7 @@
     "transaction_type": "tt_sell",
     "rate": 12.13,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713161"
+    "scraped_at": "2026-12-19T11:40:19.229799"
   },
   {
     "bank_name": "KOTAK",
@@ -2742,7 +2742,7 @@
     "transaction_type": "bills_sell",
     "rate": 12.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713164"
+    "scraped_at": "2026-12-19T11:40:19.229802"
   },
   {
     "bank_name": "KOTAK",
@@ -2751,7 +2751,7 @@
     "transaction_type": "card_sell",
     "rate": 12.19,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713167"
+    "scraped_at": "2026-12-19T11:40:19.229805"
   },
   {
     "bank_name": "KOTAK",
@@ -2760,7 +2760,7 @@
     "transaction_type": "cash_sell",
     "rate": 12.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713170"
+    "scraped_at": "2026-12-19T11:40:19.229808"
   },
   {
     "bank_name": "KOTAK",
@@ -2769,7 +2769,7 @@
     "transaction_type": "tt_sell",
     "rate": 9.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713208"
+    "scraped_at": "2026-12-19T11:40:19.229846"
   },
   {
     "bank_name": "KOTAK",
@@ -2778,7 +2778,7 @@
     "transaction_type": "bills_sell",
     "rate": 9.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713212"
+    "scraped_at": "2026-12-19T11:40:19.229850"
   },
   {
     "bank_name": "KOTAK",
@@ -2787,7 +2787,7 @@
     "transaction_type": "card_sell",
     "rate": 9.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713215"
+    "scraped_at": "2026-12-19T11:40:19.229853"
   },
   {
     "bank_name": "KOTAK",
@@ -2796,7 +2796,7 @@
     "transaction_type": "cash_sell",
     "rate": 9.38,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713218"
+    "scraped_at": "2026-12-19T11:40:19.229856"
   },
   {
     "bank_name": "KOTAK",
@@ -2805,7 +2805,7 @@
     "transaction_type": "tt_sell",
     "rate": 5.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713256"
+    "scraped_at": "2026-12-19T11:40:19.229893"
   },
   {
     "bank_name": "KOTAK",
@@ -2814,7 +2814,7 @@
     "transaction_type": "bills_sell",
     "rate": 5.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713259"
+    "scraped_at": "2026-12-19T11:40:19.229897"
   },
   {
     "bank_name": "KOTAK",
@@ -2823,7 +2823,7 @@
     "transaction_type": "card_sell",
     "rate": 5.52,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713262"
+    "scraped_at": "2026-12-19T11:40:19.229899"
   },
   {
     "bank_name": "KOTAK",
@@ -2832,7 +2832,7 @@
     "transaction_type": "cash_sell",
     "rate": 5.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713265"
+    "scraped_at": "2026-12-19T11:40:19.229903"
   },
   {
     "bank_name": "KOTAK",
@@ -2841,7 +2841,7 @@
     "transaction_type": "tt_sell",
     "rate": 25.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713303"
+    "scraped_at": "2026-12-19T11:40:19.229940"
   },
   {
     "bank_name": "KOTAK",
@@ -2850,7 +2850,7 @@
     "transaction_type": "bills_sell",
     "rate": 26.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713306"
+    "scraped_at": "2026-12-19T11:40:19.229944"
   },
   {
     "bank_name": "KOTAK",
@@ -2859,7 +2859,7 @@
     "transaction_type": "card_sell",
     "rate": 25.65,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713309"
+    "scraped_at": "2026-12-19T11:40:19.229947"
   },
   {
     "bank_name": "KOTAK",
@@ -2868,7 +2868,7 @@
     "transaction_type": "cash_sell",
     "rate": 25.86,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713324"
+    "scraped_at": "2026-12-19T11:40:19.229950"
   },
   {
     "bank_name": "KOTAK",
@@ -2877,7 +2877,7 @@
     "transaction_type": "tt_sell",
     "rate": 61.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713368"
+    "scraped_at": "2026-12-19T11:40:19.229987"
   },
   {
     "bank_name": "KOTAK",
@@ -2886,7 +2886,7 @@
     "transaction_type": "bills_sell",
     "rate": 62.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713372"
+    "scraped_at": "2026-12-19T11:40:19.229990"
   },
   {
     "bank_name": "KOTAK",
@@ -2895,7 +2895,7 @@
     "transaction_type": "card_sell",
     "rate": 62.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713375"
+    "scraped_at": "2026-12-19T11:40:19.229993"
   },
   {
     "bank_name": "KOTAK",
@@ -2904,7 +2904,7 @@
     "transaction_type": "cash_sell",
     "rate": 62.64,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713378"
+    "scraped_at": "2026-12-19T11:40:19.229996"
   },
   {
     "bank_name": "KOTAK",
@@ -2913,7 +2913,7 @@
     "transaction_type": "tt_sell",
     "rate": 50.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713418"
+    "scraped_at": "2026-12-19T11:40:19.230034"
   },
   {
     "bank_name": "KOTAK",
@@ -2922,7 +2922,7 @@
     "transaction_type": "bills_sell",
     "rate": 51.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713421"
+    "scraped_at": "2026-12-19T11:40:19.230037"
   },
   {
     "bank_name": "KOTAK",
@@ -2931,7 +2931,7 @@
     "transaction_type": "card_sell",
     "rate": 51.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713424"
+    "scraped_at": "2026-12-19T11:40:19.230040"
   },
   {
     "bank_name": "KOTAK",
@@ -2940,7 +2940,7 @@
     "transaction_type": "cash_sell",
     "rate": 51.74,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713427"
+    "scraped_at": "2026-12-19T11:40:19.230043"
   },
   {
     "bank_name": "KOTAK",
@@ -2949,7 +2949,7 @@
     "transaction_type": "tt_sell",
     "rate": 13.76,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713465"
+    "scraped_at": "2026-12-19T11:40:19.230080"
   },
   {
     "bank_name": "KOTAK",
@@ -2958,7 +2958,7 @@
     "transaction_type": "bills_sell",
     "rate": 14.29,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713468"
+    "scraped_at": "2026-12-19T11:40:19.230084"
   },
   {
     "bank_name": "KOTAK",
@@ -2967,7 +2967,7 @@
     "transaction_type": "card_sell",
     "rate": 13.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713471"
+    "scraped_at": "2026-12-19T11:40:19.230086"
   },
   {
     "bank_name": "KOTAK",
@@ -2976,7 +2976,7 @@
     "transaction_type": "cash_sell",
     "rate": 14.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713475"
+    "scraped_at": "2026-12-19T11:40:19.230089"
   },
   {
     "bank_name": "KOTAK",
@@ -2985,7 +2985,7 @@
     "transaction_type": "tt_sell",
     "rate": 72.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713513"
+    "scraped_at": "2026-12-19T11:40:19.230127"
   },
   {
     "bank_name": "KOTAK",
@@ -2994,7 +2994,7 @@
     "transaction_type": "bills_sell",
     "rate": 73.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713516"
+    "scraped_at": "2026-12-19T11:40:19.230130"
   },
   {
     "bank_name": "KOTAK",
@@ -3003,7 +3003,7 @@
     "transaction_type": "card_sell",
     "rate": 72.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713519"
+    "scraped_at": "2026-12-19T11:40:19.230133"
   },
   {
     "bank_name": "KOTAK",
@@ -3012,7 +3012,7 @@
     "transaction_type": "cash_sell",
     "rate": 72.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713522"
+    "scraped_at": "2026-12-19T11:40:19.230136"
   },
   {
     "bank_name": "KOTAK",
@@ -3021,7 +3021,7 @@
     "transaction_type": "tt_sell",
     "rate": 101.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713560"
+    "scraped_at": "2026-12-19T11:40:19.230173"
   },
   {
     "bank_name": "KOTAK",
@@ -3030,7 +3030,7 @@
     "transaction_type": "bills_sell",
     "rate": 103.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713563"
+    "scraped_at": "2026-12-19T11:40:19.230176"
   },
   {
     "bank_name": "KOTAK",
@@ -3039,7 +3039,7 @@
     "transaction_type": "card_sell",
     "rate": 102.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713566"
+    "scraped_at": "2026-12-19T11:40:19.230179"
   },
   {
     "bank_name": "KOTAK",
@@ -3048,7 +3048,7 @@
     "transaction_type": "cash_sell",
     "rate": 102.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713569"
+    "scraped_at": "2026-12-19T11:40:19.230182"
   },
   {
     "bank_name": "KOTAK",
@@ -3057,7 +3057,7 @@
     "transaction_type": "tt_sell",
     "rate": 14.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713606"
+    "scraped_at": "2026-12-19T11:40:19.230219"
   },
   {
     "bank_name": "KOTAK",
@@ -3066,7 +3066,7 @@
     "transaction_type": "bills_sell",
     "rate": 14.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713609"
+    "scraped_at": "2026-12-19T11:40:19.230222"
   },
   {
     "bank_name": "KOTAK",
@@ -3075,7 +3075,7 @@
     "transaction_type": "card_sell",
     "rate": 14.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713612"
+    "scraped_at": "2026-12-19T11:40:19.230225"
   },
   {
     "bank_name": "KOTAK",
@@ -3084,7 +3084,7 @@
     "transaction_type": "cash_sell",
     "rate": 14.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713615"
+    "scraped_at": "2026-12-19T11:40:19.230228"
   },
   {
     "bank_name": "KOTAK",
@@ -3093,7 +3093,7 @@
     "transaction_type": "tt_sell",
     "rate": 219.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713652"
+    "scraped_at": "2026-12-19T11:40:19.230271"
   },
   {
     "bank_name": "KOTAK",
@@ -3102,7 +3102,7 @@
     "transaction_type": "bills_sell",
     "rate": 219.91,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713656"
+    "scraped_at": "2026-12-19T11:40:19.230275"
   },
   {
     "bank_name": "KOTAK",
@@ -3111,7 +3111,7 @@
     "transaction_type": "card_sell",
     "rate": 222.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713658"
+    "scraped_at": "2026-12-19T11:40:19.230277"
   },
   {
     "bank_name": "KOTAK",
@@ -3120,7 +3120,7 @@
     "transaction_type": "cash_sell",
     "rate": 223.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713661"
+    "scraped_at": "2026-12-19T11:40:19.230280"
   },
   {
     "bank_name": "KOTAK",
@@ -3129,7 +3129,7 @@
     "transaction_type": "tt_sell",
     "rate": 214.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713698"
+    "scraped_at": "2026-12-19T11:40:19.230318"
   },
   {
     "bank_name": "KOTAK",
@@ -3138,7 +3138,7 @@
     "transaction_type": "bills_sell",
     "rate": 215.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713701"
+    "scraped_at": "2026-12-19T11:40:19.230321"
   },
   {
     "bank_name": "KOTAK",
@@ -3147,7 +3147,7 @@
     "transaction_type": "card_sell",
     "rate": 217.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713704"
+    "scraped_at": "2026-12-19T11:40:19.230324"
   },
   {
     "bank_name": "KOTAK",
@@ -3156,7 +3156,7 @@
     "transaction_type": "cash_sell",
     "rate": 218.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713707"
+    "scraped_at": "2026-12-19T11:40:19.230327"
   },
   {
     "bank_name": "KOTAK",
@@ -3165,7 +3165,7 @@
     "transaction_type": "tt_sell",
     "rate": 2.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713744"
+    "scraped_at": "2026-12-19T11:40:19.230378"
   },
   {
     "bank_name": "KOTAK",
@@ -3174,7 +3174,7 @@
     "transaction_type": "bills_sell",
     "rate": 2.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713747"
+    "scraped_at": "2026-12-19T11:40:19.230382"
   },
   {
     "bank_name": "KOTAK",
@@ -3183,7 +3183,7 @@
     "transaction_type": "card_sell",
     "rate": 2.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713750"
+    "scraped_at": "2026-12-19T11:40:19.230385"
   },
   {
     "bank_name": "KOTAK",
@@ -3192,7 +3192,7 @@
     "transaction_type": "cash_sell",
     "rate": 2.88,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713753"
+    "scraped_at": "2026-12-19T11:40:19.230388"
   },
   {
     "bank_name": "KOTAK",
@@ -3201,7 +3201,7 @@
     "transaction_type": "tt_sell",
     "rate": 305.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713790"
+    "scraped_at": "2026-12-19T11:40:19.230431"
   },
   {
     "bank_name": "KOTAK",
@@ -3210,7 +3210,7 @@
     "transaction_type": "bills_sell",
     "rate": 310.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713793"
+    "scraped_at": "2026-12-19T11:40:19.230434"
   },
   {
     "bank_name": "KOTAK",
@@ -3219,7 +3219,7 @@
     "transaction_type": "card_sell",
     "rate": 0.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713796"
+    "scraped_at": "2026-12-19T11:40:19.230437"
   },
   {
     "bank_name": "KOTAK",
@@ -3228,7 +3228,7 @@
     "transaction_type": "cash_sell",
     "rate": 0.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:39.713799"
+    "scraped_at": "2026-12-19T11:40:19.230440"
   },
   {
     "bank_name": "HDFC",
@@ -3237,7 +3237,7 @@
     "transaction_type": "cash_buy",
     "rate": 23.42,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548790"
+    "scraped_at": "2026-12-19T11:40:22.098840"
   },
   {
     "bank_name": "HDFC",
@@ -3246,7 +3246,7 @@
     "transaction_type": "cash_sell",
     "rate": 27.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548801"
+    "scraped_at": "2026-12-19T11:40:22.098851"
   },
   {
     "bank_name": "HDFC",
@@ -3255,7 +3255,7 @@
     "transaction_type": "bills_buy",
     "rate": 24.19,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548806"
+    "scraped_at": "2026-12-19T11:40:22.098856"
   },
   {
     "bank_name": "HDFC",
@@ -3264,7 +3264,7 @@
     "transaction_type": "bills_sell",
     "rate": 26.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548810"
+    "scraped_at": "2026-12-19T11:40:22.098860"
   },
   {
     "bank_name": "HDFC",
@@ -3273,7 +3273,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548813"
+    "scraped_at": "2026-12-19T11:40:22.098863"
   },
   {
     "bank_name": "HDFC",
@@ -3282,7 +3282,7 @@
     "transaction_type": "tt_sell",
     "rate": 25.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548817"
+    "scraped_at": "2026-12-19T11:40:22.098866"
   },
   {
     "bank_name": "HDFC",
@@ -3291,7 +3291,7 @@
     "transaction_type": "card_buy",
     "rate": 24.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548820"
+    "scraped_at": "2026-12-19T11:40:22.098870"
   },
   {
     "bank_name": "HDFC",
@@ -3300,7 +3300,7 @@
     "transaction_type": "card_sell",
     "rate": 25.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548823"
+    "scraped_at": "2026-12-19T11:40:22.098873"
   },
   {
     "bank_name": "HDFC",
@@ -3309,7 +3309,7 @@
     "transaction_type": "cash_buy",
     "rate": 57.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548838"
+    "scraped_at": "2026-12-19T11:40:22.098888"
   },
   {
     "bank_name": "HDFC",
@@ -3318,7 +3318,7 @@
     "transaction_type": "cash_sell",
     "rate": 63.97,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548841"
+    "scraped_at": "2026-12-19T11:40:22.098891"
   },
   {
     "bank_name": "HDFC",
@@ -3327,7 +3327,7 @@
     "transaction_type": "bills_buy",
     "rate": 57.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548844"
+    "scraped_at": "2026-12-19T11:40:22.098894"
   },
   {
     "bank_name": "HDFC",
@@ -3336,7 +3336,7 @@
     "transaction_type": "bills_sell",
     "rate": 62.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548846"
+    "scraped_at": "2026-12-19T11:40:22.098897"
   },
   {
     "bank_name": "HDFC",
@@ -3345,7 +3345,7 @@
     "transaction_type": "tt_buy",
     "rate": 57.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548849"
+    "scraped_at": "2026-12-19T11:40:22.098899"
   },
   {
     "bank_name": "HDFC",
@@ -3354,7 +3354,7 @@
     "transaction_type": "tt_sell",
     "rate": 61.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548851"
+    "scraped_at": "2026-12-19T11:40:22.098901"
   },
   {
     "bank_name": "HDFC",
@@ -3363,7 +3363,7 @@
     "transaction_type": "card_buy",
     "rate": 57.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548853"
+    "scraped_at": "2026-12-19T11:40:22.098904"
   },
   {
     "bank_name": "HDFC",
@@ -3372,7 +3372,7 @@
     "transaction_type": "card_sell",
     "rate": 61.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548856"
+    "scraped_at": "2026-12-19T11:40:22.098906"
   },
   {
     "bank_name": "HDFC",
@@ -3381,7 +3381,7 @@
     "transaction_type": "bills_sell",
     "rate": 62.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548859"
+    "scraped_at": "2026-12-19T11:40:22.098909"
   },
   {
     "bank_name": "HDFC",
@@ -3390,7 +3390,7 @@
     "transaction_type": "cash_buy",
     "rate": 61.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548867"
+    "scraped_at": "2026-12-19T11:40:22.098917"
   },
   {
     "bank_name": "HDFC",
@@ -3399,7 +3399,7 @@
     "transaction_type": "cash_sell",
     "rate": 67.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548869"
+    "scraped_at": "2026-12-19T11:40:22.098919"
   },
   {
     "bank_name": "HDFC",
@@ -3408,7 +3408,7 @@
     "transaction_type": "bills_buy",
     "rate": 61.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548871"
+    "scraped_at": "2026-12-19T11:40:22.098922"
   },
   {
     "bank_name": "HDFC",
@@ -3417,7 +3417,7 @@
     "transaction_type": "bills_sell",
     "rate": 66.17,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548873"
+    "scraped_at": "2026-12-19T11:40:22.098924"
   },
   {
     "bank_name": "HDFC",
@@ -3426,7 +3426,7 @@
     "transaction_type": "tt_buy",
     "rate": 62.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548876"
+    "scraped_at": "2026-12-19T11:40:22.098926"
   },
   {
     "bank_name": "HDFC",
@@ -3435,7 +3435,7 @@
     "transaction_type": "tt_sell",
     "rate": 65.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548878"
+    "scraped_at": "2026-12-19T11:40:22.098928"
   },
   {
     "bank_name": "HDFC",
@@ -3444,7 +3444,7 @@
     "transaction_type": "card_buy",
     "rate": 61.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548880"
+    "scraped_at": "2026-12-19T11:40:22.098930"
   },
   {
     "bank_name": "HDFC",
@@ -3453,7 +3453,7 @@
     "transaction_type": "card_sell",
     "rate": 66.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548882"
+    "scraped_at": "2026-12-19T11:40:22.098932"
   },
   {
     "bank_name": "HDFC",
@@ -3462,7 +3462,7 @@
     "transaction_type": "bills_sell",
     "rate": 66.17,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548885"
+    "scraped_at": "2026-12-19T11:40:22.098935"
   },
   {
     "bank_name": "HDFC",
@@ -3471,7 +3471,7 @@
     "transaction_type": "cash_buy",
     "rate": 100.78,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548892"
+    "scraped_at": "2026-12-19T11:40:22.098942"
   },
   {
     "bank_name": "HDFC",
@@ -3480,7 +3480,7 @@
     "transaction_type": "cash_sell",
     "rate": 112.19,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548894"
+    "scraped_at": "2026-12-19T11:40:22.098944"
   },
   {
     "bank_name": "HDFC",
@@ -3489,7 +3489,7 @@
     "transaction_type": "bills_buy",
     "rate": 103.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548896"
+    "scraped_at": "2026-12-19T11:40:22.098946"
   },
   {
     "bank_name": "HDFC",
@@ -3498,7 +3498,7 @@
     "transaction_type": "bills_sell",
     "rate": 109.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548898"
+    "scraped_at": "2026-12-19T11:40:22.098948"
   },
   {
     "bank_name": "HDFC",
@@ -3507,7 +3507,7 @@
     "transaction_type": "tt_buy",
     "rate": 103.71,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548900"
+    "scraped_at": "2026-12-19T11:40:22.098950"
   },
   {
     "bank_name": "HDFC",
@@ -3516,7 +3516,7 @@
     "transaction_type": "tt_sell",
     "rate": 109.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548903"
+    "scraped_at": "2026-12-19T11:40:22.098952"
   },
   {
     "bank_name": "HDFC",
@@ -3525,7 +3525,7 @@
     "transaction_type": "card_buy",
     "rate": 103.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548905"
+    "scraped_at": "2026-12-19T11:40:22.098955"
   },
   {
     "bank_name": "HDFC",
@@ -3534,7 +3534,7 @@
     "transaction_type": "card_sell",
     "rate": 109.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548907"
+    "scraped_at": "2026-12-19T11:40:22.098957"
   },
   {
     "bank_name": "HDFC",
@@ -3543,7 +3543,7 @@
     "transaction_type": "bills_buy",
     "rate": 12.71,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548920"
+    "scraped_at": "2026-12-19T11:40:22.098969"
   },
   {
     "bank_name": "HDFC",
@@ -3552,7 +3552,7 @@
     "transaction_type": "bills_sell",
     "rate": 13.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548922"
+    "scraped_at": "2026-12-19T11:40:22.098972"
   },
   {
     "bank_name": "HDFC",
@@ -3561,7 +3561,7 @@
     "transaction_type": "tt_buy",
     "rate": 12.78,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548924"
+    "scraped_at": "2026-12-19T11:40:22.098974"
   },
   {
     "bank_name": "HDFC",
@@ -3570,7 +3570,7 @@
     "transaction_type": "tt_sell",
     "rate": 13.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548926"
+    "scraped_at": "2026-12-19T11:40:22.098976"
   },
   {
     "bank_name": "HDFC",
@@ -3579,7 +3579,7 @@
     "transaction_type": "card_buy",
     "rate": 12.73,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548928"
+    "scraped_at": "2026-12-19T11:40:22.098978"
   },
   {
     "bank_name": "HDFC",
@@ -3588,7 +3588,7 @@
     "transaction_type": "card_sell",
     "rate": 13.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548930"
+    "scraped_at": "2026-12-19T11:40:22.098980"
   },
   {
     "bank_name": "HDFC",
@@ -3597,7 +3597,7 @@
     "transaction_type": "cash_buy",
     "rate": 96.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548935"
+    "scraped_at": "2026-12-19T11:40:22.098984"
   },
   {
     "bank_name": "HDFC",
@@ -3606,7 +3606,7 @@
     "transaction_type": "cash_sell",
     "rate": 103.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548937"
+    "scraped_at": "2026-12-19T11:40:22.098987"
   },
   {
     "bank_name": "HDFC",
@@ -3615,7 +3615,7 @@
     "transaction_type": "bills_buy",
     "rate": 96.31,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548939"
+    "scraped_at": "2026-12-19T11:40:22.098989"
   },
   {
     "bank_name": "HDFC",
@@ -3624,7 +3624,7 @@
     "transaction_type": "bills_sell",
     "rate": 101.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548941"
+    "scraped_at": "2026-12-19T11:40:22.098991"
   },
   {
     "bank_name": "HDFC",
@@ -3633,7 +3633,7 @@
     "transaction_type": "tt_buy",
     "rate": 96.86,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548944"
+    "scraped_at": "2026-12-19T11:40:22.098993"
   },
   {
     "bank_name": "HDFC",
@@ -3642,7 +3642,7 @@
     "transaction_type": "tt_sell",
     "rate": 101.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548946"
+    "scraped_at": "2026-12-19T11:40:22.098995"
   },
   {
     "bank_name": "HDFC",
@@ -3651,7 +3651,7 @@
     "transaction_type": "card_buy",
     "rate": 96.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548948"
+    "scraped_at": "2026-12-19T11:40:22.098997"
   },
   {
     "bank_name": "HDFC",
@@ -3660,7 +3660,7 @@
     "transaction_type": "card_sell",
     "rate": 101.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548950"
+    "scraped_at": "2026-12-19T11:40:22.098999"
   },
   {
     "bank_name": "HDFC",
@@ -3669,7 +3669,7 @@
     "transaction_type": "bills_sell",
     "rate": 101.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548952"
+    "scraped_at": "2026-12-19T11:40:22.099001"
   },
   {
     "bank_name": "HDFC",
@@ -3678,7 +3678,7 @@
     "transaction_type": "cash_buy",
     "rate": 114.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548957"
+    "scraped_at": "2026-12-19T11:40:22.099007"
   },
   {
     "bank_name": "HDFC",
@@ -3687,7 +3687,7 @@
     "transaction_type": "cash_sell",
     "rate": 122.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548959"
+    "scraped_at": "2026-12-19T11:40:22.099009"
   },
   {
     "bank_name": "HDFC",
@@ -3696,7 +3696,7 @@
     "transaction_type": "bills_buy",
     "rate": 114.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548961"
+    "scraped_at": "2026-12-19T11:40:22.099011"
   },
   {
     "bank_name": "HDFC",
@@ -3705,7 +3705,7 @@
     "transaction_type": "bills_sell",
     "rate": 121.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548964"
+    "scraped_at": "2026-12-19T11:40:22.099013"
   },
   {
     "bank_name": "HDFC",
@@ -3714,7 +3714,7 @@
     "transaction_type": "tt_buy",
     "rate": 114.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548966"
+    "scraped_at": "2026-12-19T11:40:22.099015"
   },
   {
     "bank_name": "HDFC",
@@ -3723,7 +3723,7 @@
     "transaction_type": "tt_sell",
     "rate": 121.29,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548968"
+    "scraped_at": "2026-12-19T11:40:22.099017"
   },
   {
     "bank_name": "HDFC",
@@ -3732,7 +3732,7 @@
     "transaction_type": "card_buy",
     "rate": 114.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548970"
+    "scraped_at": "2026-12-19T11:40:22.099019"
   },
   {
     "bank_name": "HDFC",
@@ -3741,7 +3741,7 @@
     "transaction_type": "card_sell",
     "rate": 121.64,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548972"
+    "scraped_at": "2026-12-19T11:40:22.099021"
   },
   {
     "bank_name": "HDFC",
@@ -3750,7 +3750,7 @@
     "transaction_type": "bills_sell",
     "rate": 121.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548974"
+    "scraped_at": "2026-12-19T11:40:22.099023"
   },
   {
     "bank_name": "HDFC",
@@ -3759,7 +3759,7 @@
     "transaction_type": "cash_buy",
     "rate": 10.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548982"
+    "scraped_at": "2026-12-19T11:40:22.099030"
   },
   {
     "bank_name": "HDFC",
@@ -3768,7 +3768,7 @@
     "transaction_type": "cash_sell",
     "rate": 12.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548984"
+    "scraped_at": "2026-12-19T11:40:22.099032"
   },
   {
     "bank_name": "HDFC",
@@ -3777,7 +3777,7 @@
     "transaction_type": "bills_buy",
     "rate": 11.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548986"
+    "scraped_at": "2026-12-19T11:40:22.099034"
   },
   {
     "bank_name": "HDFC",
@@ -3786,7 +3786,7 @@
     "transaction_type": "bills_sell",
     "rate": 12.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548988"
+    "scraped_at": "2026-12-19T11:40:22.099036"
   },
   {
     "bank_name": "HDFC",
@@ -3795,7 +3795,7 @@
     "transaction_type": "tt_buy",
     "rate": 11.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548990"
+    "scraped_at": "2026-12-19T11:40:22.099038"
   },
   {
     "bank_name": "HDFC",
@@ -3804,7 +3804,7 @@
     "transaction_type": "tt_sell",
     "rate": 12.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548992"
+    "scraped_at": "2026-12-19T11:40:22.099040"
   },
   {
     "bank_name": "HDFC",
@@ -3813,7 +3813,7 @@
     "transaction_type": "card_buy",
     "rate": 11.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548994"
+    "scraped_at": "2026-12-19T11:40:22.099042"
   },
   {
     "bank_name": "HDFC",
@@ -3822,7 +3822,7 @@
     "transaction_type": "card_sell",
     "rate": 12.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548996"
+    "scraped_at": "2026-12-19T11:40:22.099045"
   },
   {
     "bank_name": "HDFC",
@@ -3831,7 +3831,7 @@
     "transaction_type": "bills_sell",
     "rate": 12.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.548999"
+    "scraped_at": "2026-12-19T11:40:22.099047"
   },
   {
     "bank_name": "HDFC",
@@ -3840,7 +3840,7 @@
     "transaction_type": "cash_buy",
     "rate": 0.5383,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549005"
+    "scraped_at": "2026-12-19T11:40:22.099054"
   },
   {
     "bank_name": "HDFC",
@@ -3849,7 +3849,7 @@
     "transaction_type": "cash_sell",
     "rate": 0.6069,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549007"
+    "scraped_at": "2026-12-19T11:40:22.099056"
   },
   {
     "bank_name": "HDFC",
@@ -3858,7 +3858,7 @@
     "transaction_type": "bills_buy",
     "rate": 0.5469,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549010"
+    "scraped_at": "2026-12-19T11:40:22.099058"
   },
   {
     "bank_name": "HDFC",
@@ -3867,7 +3867,7 @@
     "transaction_type": "bills_sell",
     "rate": 0.5984,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549012"
+    "scraped_at": "2026-12-19T11:40:22.099060"
   },
   {
     "bank_name": "HDFC",
@@ -3876,7 +3876,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.5501,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549014"
+    "scraped_at": "2026-12-19T11:40:22.099062"
   },
   {
     "bank_name": "HDFC",
@@ -3885,7 +3885,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.5952,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549016"
+    "scraped_at": "2026-12-19T11:40:22.099064"
   },
   {
     "bank_name": "HDFC",
@@ -3894,7 +3894,7 @@
     "transaction_type": "card_buy",
     "rate": 0.5484,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549018"
+    "scraped_at": "2026-12-19T11:40:22.099066"
   },
   {
     "bank_name": "HDFC",
@@ -3903,7 +3903,7 @@
     "transaction_type": "card_sell",
     "rate": 0.5969,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549020"
+    "scraped_at": "2026-12-19T11:40:22.099068"
   },
   {
     "bank_name": "HDFC",
@@ -3912,7 +3912,7 @@
     "transaction_type": "bills_sell",
     "rate": 0.5984,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549022"
+    "scraped_at": "2026-12-19T11:40:22.099070"
   },
   {
     "bank_name": "HDFC",
@@ -3921,7 +3921,7 @@
     "transaction_type": "bills_buy",
     "rate": 0.065,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549029"
+    "scraped_at": "2026-12-19T11:40:22.099077"
   },
   {
     "bank_name": "HDFC",
@@ -3930,7 +3930,7 @@
     "transaction_type": "bills_sell",
     "rate": 0.0722,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549032"
+    "scraped_at": "2026-12-19T11:40:22.099080"
   },
   {
     "bank_name": "HDFC",
@@ -3939,7 +3939,7 @@
     "transaction_type": "tt_buy",
     "rate": 0.0654,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549034"
+    "scraped_at": "2026-12-19T11:40:22.099082"
   },
   {
     "bank_name": "HDFC",
@@ -3948,7 +3948,7 @@
     "transaction_type": "tt_sell",
     "rate": 0.0718,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549036"
+    "scraped_at": "2026-12-19T11:40:22.099084"
   },
   {
     "bank_name": "HDFC",
@@ -3957,7 +3957,7 @@
     "transaction_type": "card_buy",
     "rate": 0.0651,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549038"
+    "scraped_at": "2026-12-19T11:40:22.099086"
   },
   {
     "bank_name": "HDFC",
@@ -3966,7 +3966,7 @@
     "transaction_type": "card_sell",
     "rate": 0.0721,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549040"
+    "scraped_at": "2026-12-19T11:40:22.099088"
   },
   {
     "bank_name": "HDFC",
@@ -3975,7 +3975,7 @@
     "transaction_type": "card_buy",
     "rate": 21.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549048"
+    "scraped_at": "2026-12-19T11:40:22.099106"
   },
   {
     "bank_name": "HDFC",
@@ -3984,7 +3984,7 @@
     "transaction_type": "bills_buy",
     "rate": 8.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549055"
+    "scraped_at": "2026-12-19T11:40:22.099114"
   },
   {
     "bank_name": "HDFC",
@@ -3993,7 +3993,7 @@
     "transaction_type": "bills_sell",
     "rate": 9.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549057"
+    "scraped_at": "2026-12-19T11:40:22.099116"
   },
   {
     "bank_name": "HDFC",
@@ -4002,7 +4002,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549059"
+    "scraped_at": "2026-12-19T11:40:22.099118"
   },
   {
     "bank_name": "HDFC",
@@ -4011,7 +4011,7 @@
     "transaction_type": "tt_sell",
     "rate": 9.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549061"
+    "scraped_at": "2026-12-19T11:40:22.099120"
   },
   {
     "bank_name": "HDFC",
@@ -4020,7 +4020,7 @@
     "transaction_type": "card_buy",
     "rate": 8.73,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549063"
+    "scraped_at": "2026-12-19T11:40:22.099122"
   },
   {
     "bank_name": "HDFC",
@@ -4029,7 +4029,7 @@
     "transaction_type": "card_sell",
     "rate": 9.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549065"
+    "scraped_at": "2026-12-19T11:40:22.099124"
   },
   {
     "bank_name": "HDFC",
@@ -4038,7 +4038,7 @@
     "transaction_type": "cash_buy",
     "rate": 45.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549071"
+    "scraped_at": "2026-12-19T11:40:22.099129"
   },
   {
     "bank_name": "HDFC",
@@ -4047,7 +4047,7 @@
     "transaction_type": "cash_sell",
     "rate": 54.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549073"
+    "scraped_at": "2026-12-19T11:40:22.099131"
   },
   {
     "bank_name": "HDFC",
@@ -4056,7 +4056,7 @@
     "transaction_type": "bills_buy",
     "rate": 47.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549075"
+    "scraped_at": "2026-12-19T11:40:22.099133"
   },
   {
     "bank_name": "HDFC",
@@ -4065,7 +4065,7 @@
     "transaction_type": "bills_sell",
     "rate": 51.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549077"
+    "scraped_at": "2026-12-19T11:40:22.099135"
   },
   {
     "bank_name": "HDFC",
@@ -4074,7 +4074,7 @@
     "transaction_type": "tt_buy",
     "rate": 47.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549079"
+    "scraped_at": "2026-12-19T11:40:22.099137"
   },
   {
     "bank_name": "HDFC",
@@ -4083,7 +4083,7 @@
     "transaction_type": "tt_sell",
     "rate": 51.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549081"
+    "scraped_at": "2026-12-19T11:40:22.099139"
   },
   {
     "bank_name": "HDFC",
@@ -4092,7 +4092,7 @@
     "transaction_type": "card_buy",
     "rate": 47.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549083"
+    "scraped_at": "2026-12-19T11:40:22.099141"
   },
   {
     "bank_name": "HDFC",
@@ -4101,7 +4101,7 @@
     "transaction_type": "card_sell",
     "rate": 51.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549085"
+    "scraped_at": "2026-12-19T11:40:22.099143"
   },
   {
     "bank_name": "HDFC",
@@ -4110,7 +4110,7 @@
     "transaction_type": "bills_sell",
     "rate": 51.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549087"
+    "scraped_at": "2026-12-19T11:40:22.099145"
   },
   {
     "bank_name": "HDFC",
@@ -4119,7 +4119,7 @@
     "transaction_type": "cash_buy",
     "rate": 225.26,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549095"
+    "scraped_at": "2026-12-19T11:40:22.099153"
   },
   {
     "bank_name": "HDFC",
@@ -4128,7 +4128,7 @@
     "transaction_type": "cash_sell",
     "rate": 258.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549097"
+    "scraped_at": "2026-12-19T11:40:22.099155"
   },
   {
     "bank_name": "HDFC",
@@ -4137,7 +4137,7 @@
     "transaction_type": "bills_buy",
     "rate": 230.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549099"
+    "scraped_at": "2026-12-19T11:40:22.099157"
   },
   {
     "bank_name": "HDFC",
@@ -4146,7 +4146,7 @@
     "transaction_type": "bills_sell",
     "rate": 248.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549101"
+    "scraped_at": "2026-12-19T11:40:22.099159"
   },
   {
     "bank_name": "HDFC",
@@ -4155,7 +4155,7 @@
     "transaction_type": "tt_buy",
     "rate": 231.78,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549103"
+    "scraped_at": "2026-12-19T11:40:22.099161"
   },
   {
     "bank_name": "HDFC",
@@ -4164,7 +4164,7 @@
     "transaction_type": "tt_sell",
     "rate": 247.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549105"
+    "scraped_at": "2026-12-19T11:40:22.099163"
   },
   {
     "bank_name": "HDFC",
@@ -4173,7 +4173,7 @@
     "transaction_type": "card_buy",
     "rate": 230.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549107"
+    "scraped_at": "2026-12-19T11:40:22.099165"
   },
   {
     "bank_name": "HDFC",
@@ -4182,7 +4182,7 @@
     "transaction_type": "card_sell",
     "rate": 248.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549109"
+    "scraped_at": "2026-12-19T11:40:22.099168"
   },
   {
     "bank_name": "HDFC",
@@ -4191,7 +4191,7 @@
     "transaction_type": "cash_buy",
     "rate": 23.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549113"
+    "scraped_at": "2026-12-19T11:40:22.099171"
   },
   {
     "bank_name": "HDFC",
@@ -4200,7 +4200,7 @@
     "transaction_type": "cash_sell",
     "rate": 26.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549115"
+    "scraped_at": "2026-12-19T11:40:22.099173"
   },
   {
     "bank_name": "HDFC",
@@ -4209,7 +4209,7 @@
     "transaction_type": "bills_buy",
     "rate": 23.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549117"
+    "scraped_at": "2026-12-19T11:40:22.099175"
   },
   {
     "bank_name": "HDFC",
@@ -4218,7 +4218,7 @@
     "transaction_type": "bills_sell",
     "rate": 25.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549120"
+    "scraped_at": "2026-12-19T11:40:22.099177"
   },
   {
     "bank_name": "HDFC",
@@ -4227,7 +4227,7 @@
     "transaction_type": "tt_buy",
     "rate": 23.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549122"
+    "scraped_at": "2026-12-19T11:40:22.099179"
   },
   {
     "bank_name": "HDFC",
@@ -4236,7 +4236,7 @@
     "transaction_type": "tt_sell",
     "rate": 25.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549124"
+    "scraped_at": "2026-12-19T11:40:22.099182"
   },
   {
     "bank_name": "HDFC",
@@ -4245,7 +4245,7 @@
     "transaction_type": "card_buy",
     "rate": 23.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549126"
+    "scraped_at": "2026-12-19T11:40:22.099184"
   },
   {
     "bank_name": "HDFC",
@@ -4254,7 +4254,7 @@
     "transaction_type": "card_sell",
     "rate": 25.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549128"
+    "scraped_at": "2026-12-19T11:40:22.099186"
   },
   {
     "bank_name": "HDFC",
@@ -4263,7 +4263,7 @@
     "transaction_type": "bills_buy",
     "rate": 8.29,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549132"
+    "scraped_at": "2026-12-19T11:40:22.099190"
   },
   {
     "bank_name": "HDFC",
@@ -4272,7 +4272,7 @@
     "transaction_type": "bills_sell",
     "rate": 9.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549134"
+    "scraped_at": "2026-12-19T11:40:22.099192"
   },
   {
     "bank_name": "HDFC",
@@ -4281,7 +4281,7 @@
     "transaction_type": "tt_buy",
     "rate": 8.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549136"
+    "scraped_at": "2026-12-19T11:40:22.099194"
   },
   {
     "bank_name": "HDFC",
@@ -4290,7 +4290,7 @@
     "transaction_type": "tt_sell",
     "rate": 9.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549138"
+    "scraped_at": "2026-12-19T11:40:22.099196"
   },
   {
     "bank_name": "HDFC",
@@ -4299,7 +4299,7 @@
     "transaction_type": "card_buy",
     "rate": 8.31,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549140"
+    "scraped_at": "2026-12-19T11:40:22.099198"
   },
   {
     "bank_name": "HDFC",
@@ -4308,7 +4308,7 @@
     "transaction_type": "card_sell",
     "rate": 9.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549142"
+    "scraped_at": "2026-12-19T11:40:22.099200"
   },
   {
     "bank_name": "HDFC",
@@ -4317,7 +4317,7 @@
     "transaction_type": "cash_buy",
     "rate": 66.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549146"
+    "scraped_at": "2026-12-19T11:40:22.099204"
   },
   {
     "bank_name": "HDFC",
@@ -4326,7 +4326,7 @@
     "transaction_type": "cash_sell",
     "rate": 75.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549148"
+    "scraped_at": "2026-12-19T11:40:22.099206"
   },
   {
     "bank_name": "HDFC",
@@ -4335,7 +4335,7 @@
     "transaction_type": "bills_buy",
     "rate": 69.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549150"
+    "scraped_at": "2026-12-19T11:40:22.099208"
   },
   {
     "bank_name": "HDFC",
@@ -4344,7 +4344,7 @@
     "transaction_type": "bills_sell",
     "rate": 72.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549152"
+    "scraped_at": "2026-12-19T11:40:22.099210"
   },
   {
     "bank_name": "HDFC",
@@ -4353,7 +4353,7 @@
     "transaction_type": "tt_buy",
     "rate": 69.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549154"
+    "scraped_at": "2026-12-19T11:40:22.099212"
   },
   {
     "bank_name": "HDFC",
@@ -4362,7 +4362,7 @@
     "transaction_type": "tt_sell",
     "rate": 72.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549156"
+    "scraped_at": "2026-12-19T11:40:22.099214"
   },
   {
     "bank_name": "HDFC",
@@ -4371,7 +4371,7 @@
     "transaction_type": "card_buy",
     "rate": 69.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549158"
+    "scraped_at": "2026-12-19T11:40:22.099216"
   },
   {
     "bank_name": "HDFC",
@@ -4380,7 +4380,7 @@
     "transaction_type": "card_sell",
     "rate": 72.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549160"
+    "scraped_at": "2026-12-19T11:40:22.099218"
   },
   {
     "bank_name": "HDFC",
@@ -4389,7 +4389,7 @@
     "transaction_type": "bills_sell",
     "rate": 72.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549163"
+    "scraped_at": "2026-12-19T11:40:22.099220"
   },
   {
     "bank_name": "HDFC",
@@ -4398,7 +4398,7 @@
     "transaction_type": "cash_buy",
     "rate": 2.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549166"
+    "scraped_at": "2026-12-19T11:40:22.099224"
   },
   {
     "bank_name": "HDFC",
@@ -4407,7 +4407,7 @@
     "transaction_type": "cash_sell",
     "rate": 2.97,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549168"
+    "scraped_at": "2026-12-19T11:40:22.099226"
   },
   {
     "bank_name": "HDFC",
@@ -4416,7 +4416,7 @@
     "transaction_type": "bills_buy",
     "rate": 2.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549170"
+    "scraped_at": "2026-12-19T11:40:22.099228"
   },
   {
     "bank_name": "HDFC",
@@ -4425,7 +4425,7 @@
     "transaction_type": "bills_sell",
     "rate": 2.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549172"
+    "scraped_at": "2026-12-19T11:40:22.099230"
   },
   {
     "bank_name": "HDFC",
@@ -4434,7 +4434,7 @@
     "transaction_type": "tt_buy",
     "rate": 2.6,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549174"
+    "scraped_at": "2026-12-19T11:40:22.099232"
   },
   {
     "bank_name": "HDFC",
@@ -4443,7 +4443,7 @@
     "transaction_type": "tt_sell",
     "rate": 2.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549176"
+    "scraped_at": "2026-12-19T11:40:22.099234"
   },
   {
     "bank_name": "HDFC",
@@ -4452,7 +4452,7 @@
     "transaction_type": "card_buy",
     "rate": 2.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549178"
+    "scraped_at": "2026-12-19T11:40:22.099236"
   },
   {
     "bank_name": "HDFC",
@@ -4461,7 +4461,7 @@
     "transaction_type": "card_sell",
     "rate": 2.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549180"
+    "scraped_at": "2026-12-19T11:40:22.099238"
   },
   {
     "bank_name": "HDFC",
@@ -4470,7 +4470,7 @@
     "transaction_type": "cash_buy",
     "rate": 89.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549184"
+    "scraped_at": "2026-12-19T11:40:22.099242"
   },
   {
     "bank_name": "HDFC",
@@ -4479,7 +4479,7 @@
     "transaction_type": "cash_sell",
     "rate": 94.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549186"
+    "scraped_at": "2026-12-19T11:40:22.099244"
   },
   {
     "bank_name": "HDFC",
@@ -4488,7 +4488,7 @@
     "transaction_type": "bills_buy",
     "rate": 90.07,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549188"
+    "scraped_at": "2026-12-19T11:40:22.099246"
   },
   {
     "bank_name": "HDFC",
@@ -4497,7 +4497,7 @@
     "transaction_type": "bills_sell",
     "rate": 94.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549190"
+    "scraped_at": "2026-12-19T11:40:22.099248"
   },
   {
     "bank_name": "HDFC",
@@ -4506,7 +4506,7 @@
     "transaction_type": "tt_buy",
     "rate": 90.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549192"
+    "scraped_at": "2026-12-19T11:40:22.099250"
   },
   {
     "bank_name": "HDFC",
@@ -4515,7 +4515,7 @@
     "transaction_type": "tt_sell",
     "rate": 93.88,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549194"
+    "scraped_at": "2026-12-19T11:40:22.099252"
   },
   {
     "bank_name": "HDFC",
@@ -4524,7 +4524,7 @@
     "transaction_type": "card_buy",
     "rate": 90.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549197"
+    "scraped_at": "2026-12-19T11:40:22.099254"
   },
   {
     "bank_name": "HDFC",
@@ -4533,7 +4533,7 @@
     "transaction_type": "card_sell",
     "rate": 94.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549199"
+    "scraped_at": "2026-12-19T11:40:22.099257"
   },
   {
     "bank_name": "HDFC",
@@ -4542,7 +4542,7 @@
     "transaction_type": "bills_sell",
     "rate": 94.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549201"
+    "scraped_at": "2026-12-19T11:40:22.099259"
   },
   {
     "bank_name": "HDFC",
@@ -4551,7 +4551,7 @@
     "transaction_type": "cash_buy",
     "rate": 4.74,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549206"
+    "scraped_at": "2026-12-19T11:40:22.099263"
   },
   {
     "bank_name": "HDFC",
@@ -4560,7 +4560,7 @@
     "transaction_type": "cash_sell",
     "rate": 5.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549208"
+    "scraped_at": "2026-12-19T11:40:22.099265"
   },
   {
     "bank_name": "HDFC",
@@ -4569,7 +4569,7 @@
     "transaction_type": "bills_buy",
     "rate": 4.96,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549210"
+    "scraped_at": "2026-12-19T11:40:22.099267"
   },
   {
     "bank_name": "HDFC",
@@ -4578,7 +4578,7 @@
     "transaction_type": "bills_sell",
     "rate": 5.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549212"
+    "scraped_at": "2026-12-19T11:40:22.099269"
   },
   {
     "bank_name": "HDFC",
@@ -4587,7 +4587,7 @@
     "transaction_type": "tt_buy",
     "rate": 4.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549214"
+    "scraped_at": "2026-12-19T11:40:22.099271"
   },
   {
     "bank_name": "HDFC",
@@ -4596,7 +4596,7 @@
     "transaction_type": "tt_sell",
     "rate": 5.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549216"
+    "scraped_at": "2026-12-19T11:40:22.099273"
   },
   {
     "bank_name": "HDFC",
@@ -4605,7 +4605,7 @@
     "transaction_type": "card_buy",
     "rate": 4.97,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549218"
+    "scraped_at": "2026-12-19T11:40:22.099275"
   },
   {
     "bank_name": "HDFC",
@@ -4614,7 +4614,7 @@
     "transaction_type": "card_sell",
     "rate": 5.47,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549220"
+    "scraped_at": "2026-12-19T11:40:22.099277"
   },
   {
     "bank_name": "HDFC",
@@ -4623,7 +4623,7 @@
     "transaction_type": "card_buy",
     "rate": 1.65,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549227"
+    "scraped_at": "2026-12-19T11:40:22.099284"
   },
   {
     "bank_name": "HDFC",
@@ -4632,7 +4632,7 @@
     "transaction_type": "bills_buy",
     "rate": 235.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549232"
+    "scraped_at": "2026-12-19T11:40:22.099288"
   },
   {
     "bank_name": "HDFC",
@@ -4641,7 +4641,7 @@
     "transaction_type": "bills_sell",
     "rate": 253.58,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549234"
+    "scraped_at": "2026-12-19T11:40:22.099290"
   },
   {
     "bank_name": "HDFC",
@@ -4650,7 +4650,7 @@
     "transaction_type": "tt_buy",
     "rate": 237.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549236"
+    "scraped_at": "2026-12-19T11:40:22.099292"
   },
   {
     "bank_name": "HDFC",
@@ -4659,7 +4659,7 @@
     "transaction_type": "tt_sell",
     "rate": 252.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549238"
+    "scraped_at": "2026-12-19T11:40:22.099294"
   },
   {
     "bank_name": "HDFC",
@@ -4668,7 +4668,7 @@
     "transaction_type": "card_buy",
     "rate": 236.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549240"
+    "scraped_at": "2026-12-19T11:40:22.099296"
   },
   {
     "bank_name": "HDFC",
@@ -4677,7 +4677,7 @@
     "transaction_type": "card_sell",
     "rate": 253.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549242"
+    "scraped_at": "2026-12-19T11:40:22.099298"
   },
   {
     "bank_name": "HDFC",
@@ -4686,7 +4686,7 @@
     "transaction_type": "bills_buy",
     "rate": 286.17,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549246"
+    "scraped_at": "2026-12-19T11:40:22.099302"
   },
   {
     "bank_name": "HDFC",
@@ -4695,7 +4695,7 @@
     "transaction_type": "bills_sell",
     "rate": 308.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549249"
+    "scraped_at": "2026-12-19T11:40:22.099305"
   },
   {
     "bank_name": "HDFC",
@@ -4704,7 +4704,7 @@
     "transaction_type": "tt_buy",
     "rate": 287.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549251"
+    "scraped_at": "2026-12-19T11:40:22.099307"
   },
   {
     "bank_name": "HDFC",
@@ -4713,7 +4713,7 @@
     "transaction_type": "tt_sell",
     "rate": 306.86,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549253"
+    "scraped_at": "2026-12-19T11:40:22.099309"
   },
   {
     "bank_name": "HDFC",
@@ -4722,7 +4722,7 @@
     "transaction_type": "card_buy",
     "rate": 286.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549255"
+    "scraped_at": "2026-12-19T11:40:22.099311"
   },
   {
     "bank_name": "HDFC",
@@ -4731,7 +4731,7 @@
     "transaction_type": "card_sell",
     "rate": 308.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549257"
+    "scraped_at": "2026-12-19T11:40:22.099313"
   },
   {
     "bank_name": "HDFC",
@@ -4740,7 +4740,7 @@
     "transaction_type": "bills_buy",
     "rate": 24.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549261"
+    "scraped_at": "2026-12-19T11:40:22.099317"
   },
   {
     "bank_name": "HDFC",
@@ -4749,7 +4749,7 @@
     "transaction_type": "bills_sell",
     "rate": 26.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549263"
+    "scraped_at": "2026-12-19T11:40:22.099319"
   },
   {
     "bank_name": "HDFC",
@@ -4758,7 +4758,7 @@
     "transaction_type": "tt_buy",
     "rate": 24.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549265"
+    "scraped_at": "2026-12-19T11:40:22.099321"
   },
   {
     "bank_name": "HDFC",
@@ -4767,7 +4767,7 @@
     "transaction_type": "tt_sell",
     "rate": 26.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549267"
+    "scraped_at": "2026-12-19T11:40:22.099323"
   },
   {
     "bank_name": "HDFC",
@@ -4776,7 +4776,7 @@
     "transaction_type": "card_buy",
     "rate": 24.26,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549269"
+    "scraped_at": "2026-12-19T11:40:22.099325"
   },
   {
     "bank_name": "HDFC",
@@ -4785,7 +4785,7 @@
     "transaction_type": "card_sell",
     "rate": 26.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549271"
+    "scraped_at": "2026-12-19T11:40:22.099327"
   },
   {
     "bank_name": "HDFC",
@@ -4794,7 +4794,7 @@
     "transaction_type": "cash_buy",
     "rate": 13.22,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549278"
+    "scraped_at": "2026-12-19T11:40:22.099333"
   },
   {
     "bank_name": "HDFC",
@@ -4803,7 +4803,7 @@
     "transaction_type": "cash_sell",
     "rate": 14.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549280"
+    "scraped_at": "2026-12-19T11:40:22.099335"
   },
   {
     "bank_name": "HDFC",
@@ -4812,7 +4812,7 @@
     "transaction_type": "bills_buy",
     "rate": 13.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549282"
+    "scraped_at": "2026-12-19T11:40:22.099337"
   },
   {
     "bank_name": "HDFC",
@@ -4821,7 +4821,7 @@
     "transaction_type": "bills_sell",
     "rate": 14.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549284"
+    "scraped_at": "2026-12-19T11:40:22.099339"
   },
   {
     "bank_name": "HDFC",
@@ -4830,7 +4830,7 @@
     "transaction_type": "tt_buy",
     "rate": 13.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549286"
+    "scraped_at": "2026-12-19T11:40:22.099341"
   },
   {
     "bank_name": "HDFC",
@@ -4839,6 +4839,6 @@
     "transaction_type": "tt_sell",
     "rate": 14.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-18T12:10:42.549288"
+    "scraped_at": "2026-12-19T11:40:22.099343"
   }
 ]
