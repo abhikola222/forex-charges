@@ -1,6 +1,6 @@
 {
-  "scraping_date": "2026-12-25T13:17:51.753360",
-  "total_rates": 538,
+  "scraping_date": "2026-12-26T12:38:02.737844",
+  "total_rates": 378,
   "unique_currencies": [
     "AED",
     "AUD",
@@ -45,58 +45,58 @@
       "status": "success",
       "rates_count": 120,
       "currencies": [
-        "QAR",
-        "CHF",
-        "MXN",
-        "DKK",
-        "AUD",
-        "HKD",
-        "OMR",
-        "EUR",
-        "NOK",
-        "GBP",
         "SAR",
-        "NZD",
-        "BHD",
-        "CAD",
-        "USD",
         "KWD",
-        "AED",
         "SEK",
-        "SGD",
+        "GBP",
+        "BHD",
+        "CHF",
+        "CNH",
+        "AUD",
         "JPY",
-        "CNH"
+        "AED",
+        "CAD",
+        "NZD",
+        "DKK",
+        "HKD",
+        "NOK",
+        "USD",
+        "EUR",
+        "OMR",
+        "MXN",
+        "SGD",
+        "QAR"
       ]
     },
     "ICICI": {
       "status": "success",
       "rates_count": 79,
       "currencies": [
-        "QAR",
-        "CHF",
-        "DKK",
-        "AUD",
-        "HKD",
-        "OMR",
-        "EUR",
-        "NOK",
-        "THB",
-        "GBP",
-        "PLN",
         "SAR",
-        "NZD",
-        "KRW",
-        "BHD",
-        "CAD",
-        "ZAR",
-        "USD",
+        "MYR",
         "KWD",
-        "AED",
         "SEK",
-        "SGD",
-        "JPY",
+        "ZAR",
+        "GBP",
+        "BHD",
+        "CHF",
         "CNH",
-        "MYR"
+        "AUD",
+        "JPY",
+        "AED",
+        "CAD",
+        "NZD",
+        "DKK",
+        "HKD",
+        "NOK",
+        "USD",
+        "KRW",
+        "EUR",
+        "OMR",
+        "THB",
+        "PLN",
+        "SGD",
+        "QAR"
       ]
     },
     "AXIS": {
@@ -116,29 +116,8 @@
     },
     "KOTAK": {
       "status": "success",
-      "rates_count": 160,
-      "currencies": [
-        "CHF",
-        "DKK",
-        "AUD",
-        "HKD",
-        "OMR",
-        "EUR",
-        "THB",
-        "GBP",
-        "SAR",
-        "NZD",
-        "BHD",
-        "CAD",
-        "ZAR",
-        "USD",
-        "KWD",
-        "AED",
-        "SEK",
-        "SGD",
-        "JPY",
-        "CNH"
-      ]
+      "rates_count": 0,
+      "currencies": []
     },
     "SBI": {
       "status": "success",
@@ -149,31 +128,31 @@
       "status": "success",
       "rates_count": 179,
       "currencies": [
-        "QAR",
-        "CHF",
-        "DKK",
-        "AUD",
-        "HKD",
-        "TRY",
-        "OMR",
-        "EUR",
-        "NOK",
-        "THB",
-        "GBP",
+        "MYR",
         "SAR",
-        "NZD",
-        "KRW",
-        "BHD",
-        "CAD",
-        "ZAR",
-        "USD",
         "KWD",
-        "AED",
         "SEK",
-        "SGD",
-        "JPY",
+        "ZAR",
+        "GBP",
+        "BHD",
+        "CHF",
         "CNH",
-        "MYR"
+        "AUD",
+        "JPY",
+        "AED",
+        "CAD",
+        "NZD",
+        "DKK",
+        "HKD",
+        "NOK",
+        "USD",
+        "KRW",
+        "EUR",
+        "OMR",
+        "THB",
+        "SGD",
+        "TRY",
+        "QAR"
       ]
     }
   },
@@ -181,92 +160,77 @@
     "GBP": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "USD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "CAD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "EUR": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "AUD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "HKD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "SGD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "AED": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "NZD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "BHD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "CHF": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "CNH": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "DKK": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "JPY": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "KWD": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "MXN": [
       "HSBC"
@@ -279,8 +243,7 @@
     "OMR": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "QAR": [
       "HDFC",
@@ -290,24 +253,20 @@
     "SAR": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "SEK": [
       "HDFC",
       "HSBC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "THB": [
       "HDFC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "ZAR": [
       "HDFC",
-      "ICICI",
-      "KOTAK"
+      "ICICI"
     ],
     "KRW": [
       "HDFC",
