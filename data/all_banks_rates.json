@@ -4,216 +4,216 @@
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "bills_buy",
-    "rate": 115.53,
+    "rate": 115.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565920"
+    "scraped_at": "2026-12-28T15:43:29.515920"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "bills_sell",
-    "rate": 121.45,
+    "rate": 121.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565931"
+    "scraped_at": "2026-12-28T15:43:29.515933"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "tt_buy",
-    "rate": 115.53,
+    "rate": 115.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565935"
+    "scraped_at": "2026-12-28T15:43:29.515937"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "tt_sell",
-    "rate": 121.45,
+    "rate": 121.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565939"
+    "scraped_at": "2026-12-28T15:43:29.515940"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "cash_buy",
-    "rate": 115.53,
+    "rate": 115.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565942"
+    "scraped_at": "2026-12-28T15:43:29.515943"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "cash_sell",
-    "rate": 121.45,
+    "rate": 121.77,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565945"
+    "scraped_at": "2026-12-28T15:43:29.515946"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "bills_buy",
-    "rate": 90.98,
+    "rate": 91.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565975"
+    "scraped_at": "2026-12-28T15:43:29.515973"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "bills_sell",
-    "rate": 94.52,
+    "rate": 94.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565978"
+    "scraped_at": "2026-12-28T15:43:29.515975"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "tt_buy",
-    "rate": 90.98,
+    "rate": 91.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565980"
+    "scraped_at": "2026-12-28T15:43:29.515977"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "tt_sell",
-    "rate": 94.52,
+    "rate": 94.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565983"
+    "scraped_at": "2026-12-28T15:43:29.515980"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "cash_buy",
-    "rate": 90.98,
+    "rate": 91.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565985"
+    "scraped_at": "2026-12-28T15:43:29.515982"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "cash_sell",
-    "rate": 94.52,
+    "rate": 94.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.565988"
+    "scraped_at": "2026-12-28T15:43:29.515985"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "bills_buy",
-    "rate": 63.0,
+    "rate": 63.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566007"
+    "scraped_at": "2026-12-28T15:43:29.516002"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "bills_sell",
-    "rate": 66.23,
+    "rate": 66.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566009"
+    "scraped_at": "2026-12-28T15:43:29.516004"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_buy",
-    "rate": 63.0,
+    "rate": 63.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566012"
+    "scraped_at": "2026-12-28T15:43:29.516006"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_sell",
-    "rate": 66.23,
+    "rate": 66.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566014"
+    "scraped_at": "2026-12-28T15:43:29.516009"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "cash_buy",
-    "rate": 63.0,
+    "rate": 63.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566017"
+    "scraped_at": "2026-12-28T15:43:29.516011"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "cash_sell",
-    "rate": 66.23,
+    "rate": 66.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566020"
+    "scraped_at": "2026-12-28T15:43:29.516014"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "bills_buy",
-    "rate": 96.65,
+    "rate": 96.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566035"
+    "scraped_at": "2026-12-28T15:43:29.516027"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "bills_sell",
-    "rate": 101.6,
+    "rate": 101.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566037"
+    "scraped_at": "2026-12-28T15:43:29.516030"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "tt_buy",
-    "rate": 96.65,
+    "rate": 96.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566040"
+    "scraped_at": "2026-12-28T15:43:29.516032"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "tt_sell",
-    "rate": 101.6,
+    "rate": 101.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566042"
+    "scraped_at": "2026-12-28T15:43:29.516034"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "cash_buy",
-    "rate": 96.65,
+    "rate": 96.94,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566044"
+    "scraped_at": "2026-12-28T15:43:29.516036"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "cash_sell",
-    "rate": 101.6,
+    "rate": 101.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566047"
+    "scraped_at": "2026-12-28T15:43:29.516039"
   },
   {
     "bank_name": "HSBC",
@@ -222,7 +222,7 @@
     "transaction_type": "bills_buy",
     "rate": 58.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566061"
+    "scraped_at": "2026-12-28T15:43:29.516051"
   },
   {
     "bank_name": "HSBC",
@@ -231,7 +231,7 @@
     "transaction_type": "bills_sell",
     "rate": 61.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566064"
+    "scraped_at": "2026-12-28T15:43:29.516053"
   },
   {
     "bank_name": "HSBC",
@@ -240,7 +240,7 @@
     "transaction_type": "tt_buy",
     "rate": 58.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566067"
+    "scraped_at": "2026-12-28T15:43:29.516056"
   },
   {
     "bank_name": "HSBC",
@@ -249,7 +249,7 @@
     "transaction_type": "tt_sell",
     "rate": 61.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566069"
+    "scraped_at": "2026-12-28T15:43:29.516058"
   },
   {
     "bank_name": "HSBC",
@@ -258,7 +258,7 @@
     "transaction_type": "cash_buy",
     "rate": 58.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566071"
+    "scraped_at": "2026-12-28T15:43:29.516060"
   },
   {
     "bank_name": "HSBC",
@@ -267,1393 +267,1393 @@
     "transaction_type": "cash_sell",
     "rate": 61.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566074"
+    "scraped_at": "2026-12-28T15:43:29.516062"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "bills_buy",
-    "rate": 11.51,
+    "rate": 11.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566097"
+    "scraped_at": "2026-12-28T15:43:29.516076"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "bills_sell",
-    "rate": 12.16,
+    "rate": 12.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566099"
+    "scraped_at": "2026-12-28T15:43:29.516078"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_buy",
-    "rate": 11.51,
+    "rate": 11.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566102"
+    "scraped_at": "2026-12-28T15:43:29.516080"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_sell",
-    "rate": 12.16,
+    "rate": 12.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566104"
+    "scraped_at": "2026-12-28T15:43:29.516096"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "cash_buy",
-    "rate": 11.51,
+    "rate": 11.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566106"
+    "scraped_at": "2026-12-28T15:43:29.516098"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "cash_sell",
-    "rate": 12.16,
+    "rate": 12.2,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566109"
+    "scraped_at": "2026-12-28T15:43:29.516100"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "bills_buy",
-    "rate": 69.42,
+    "rate": 69.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566123"
+    "scraped_at": "2026-12-28T15:43:29.516116"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "bills_sell",
-    "rate": 73.37,
+    "rate": 73.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566126"
+    "scraped_at": "2026-12-28T15:43:29.516119"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_buy",
-    "rate": 69.42,
+    "rate": 69.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566128"
+    "scraped_at": "2026-12-28T15:43:29.516121"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_sell",
-    "rate": 73.37,
+    "rate": 73.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566131"
+    "scraped_at": "2026-12-28T15:43:29.516123"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "cash_buy",
-    "rate": 69.42,
+    "rate": 69.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566133"
+    "scraped_at": "2026-12-28T15:43:29.516125"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "cash_sell",
-    "rate": 73.37,
+    "rate": 73.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566136"
+    "scraped_at": "2026-12-28T15:43:29.516127"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "bills_buy",
-    "rate": 24.55,
+    "rate": 24.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566150"
+    "scraped_at": "2026-12-28T15:43:29.516143"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "bills_sell",
-    "rate": 25.95,
+    "rate": 26.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566153"
+    "scraped_at": "2026-12-28T15:43:29.516145"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "tt_buy",
-    "rate": 24.55,
+    "rate": 24.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566155"
+    "scraped_at": "2026-12-28T15:43:29.516148"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "tt_sell",
-    "rate": 25.95,
+    "rate": 26.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566158"
+    "scraped_at": "2026-12-28T15:43:29.516150"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "cash_buy",
-    "rate": 24.55,
+    "rate": 24.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566160"
+    "scraped_at": "2026-12-28T15:43:29.516152"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "AED",
     "currency_name": "United Arab Emirates Dirham",
     "transaction_type": "cash_sell",
-    "rate": 25.95,
+    "rate": 26.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566162"
+    "scraped_at": "2026-12-28T15:43:29.516154"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "bills_buy",
-    "rate": 48.72,
+    "rate": 48.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566176"
+    "scraped_at": "2026-12-28T15:43:29.516167"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "bills_sell",
-    "rate": 51.22,
+    "rate": 51.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566178"
+    "scraped_at": "2026-12-28T15:43:29.516169"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_buy",
-    "rate": 48.72,
+    "rate": 48.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566180"
+    "scraped_at": "2026-12-28T15:43:29.516171"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_sell",
-    "rate": 51.22,
+    "rate": 51.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566183"
+    "scraped_at": "2026-12-28T15:43:29.516173"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "cash_buy",
-    "rate": 48.72,
+    "rate": 48.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566185"
+    "scraped_at": "2026-12-28T15:43:29.516176"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "cash_sell",
-    "rate": 51.22,
+    "rate": 51.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566188"
+    "scraped_at": "2026-12-28T15:43:29.516178"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "bills_buy",
-    "rate": 238.72,
+    "rate": 239.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566201"
+    "scraped_at": "2026-12-28T15:43:29.516191"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "bills_sell",
-    "rate": 253.29,
+    "rate": 254.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566204"
+    "scraped_at": "2026-12-28T15:43:29.516193"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_buy",
-    "rate": 238.72,
+    "rate": 239.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566206"
+    "scraped_at": "2026-12-28T15:43:29.516196"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_sell",
-    "rate": 253.29,
+    "rate": 254.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566209"
+    "scraped_at": "2026-12-28T15:43:29.516198"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "cash_buy",
-    "rate": 238.72,
+    "rate": 239.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566211"
+    "scraped_at": "2026-12-28T15:43:29.516200"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "cash_sell",
-    "rate": 253.29,
+    "rate": 254.12,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566214"
+    "scraped_at": "2026-12-28T15:43:29.516202"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "bills_buy",
-    "rate": 104.68,
+    "rate": 105.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566227"
+    "scraped_at": "2026-12-28T15:43:29.516215"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "bills_sell",
-    "rate": 110.04,
+    "rate": 110.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566229"
+    "scraped_at": "2026-12-28T15:43:29.516217"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_buy",
-    "rate": 104.68,
+    "rate": 105.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566233"
+    "scraped_at": "2026-12-28T15:43:29.516221"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_sell",
-    "rate": 110.04,
+    "rate": 110.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566236"
+    "scraped_at": "2026-12-28T15:43:29.516223"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "cash_buy",
-    "rate": 104.68,
+    "rate": 105.02,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566238"
+    "scraped_at": "2026-12-28T15:43:29.516225"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "cash_sell",
-    "rate": 110.04,
+    "rate": 110.4,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566241"
+    "scraped_at": "2026-12-28T15:43:29.516227"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "bills_buy",
-    "rate": 13.49,
+    "rate": 13.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566254"
+    "scraped_at": "2026-12-28T15:43:29.516240"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "bills_sell",
-    "rate": 14.26,
+    "rate": 14.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566256"
+    "scraped_at": "2026-12-28T15:43:29.516242"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "tt_buy",
-    "rate": 13.49,
+    "rate": 13.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566259"
+    "scraped_at": "2026-12-28T15:43:29.516244"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "tt_sell",
-    "rate": 14.26,
+    "rate": 14.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566261"
+    "scraped_at": "2026-12-28T15:43:29.516246"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "bills_buy",
-    "rate": 12.89,
+    "rate": 12.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566284"
+    "scraped_at": "2026-12-28T15:43:29.516268"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "bills_sell",
-    "rate": 13.63,
+    "rate": 13.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566287"
+    "scraped_at": "2026-12-28T15:43:29.516270"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "tt_buy",
-    "rate": 12.89,
+    "rate": 12.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566289"
+    "scraped_at": "2026-12-28T15:43:29.516273"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "tt_sell",
-    "rate": 13.63,
+    "rate": 13.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566292"
+    "scraped_at": "2026-12-28T15:43:29.516275"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "cash_buy",
-    "rate": 12.89,
+    "rate": 12.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566294"
+    "scraped_at": "2026-12-28T15:43:29.516277"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "cash_sell",
-    "rate": 13.63,
+    "rate": 13.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566296"
+    "scraped_at": "2026-12-28T15:43:29.516279"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "bills_buy",
-    "rate": 0.5590999999999999,
+    "rate": 0.5594,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566310"
+    "scraped_at": "2026-12-28T15:43:29.516291"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "bills_sell",
-    "rate": 0.5877,
+    "rate": 0.588,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566313"
+    "scraped_at": "2026-12-28T15:43:29.516294"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "tt_buy",
-    "rate": 0.5590999999999999,
+    "rate": 0.5594,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566315"
+    "scraped_at": "2026-12-28T15:43:29.516296"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "tt_sell",
-    "rate": 0.5877,
+    "rate": 0.588,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566318"
+    "scraped_at": "2026-12-28T15:43:29.516299"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "cash_buy",
-    "rate": 0.5590999999999999,
+    "rate": 0.5594,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566320"
+    "scraped_at": "2026-12-28T15:43:29.516301"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen / 100",
     "transaction_type": "cash_sell",
-    "rate": 0.5877,
+    "rate": 0.588,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566323"
+    "scraped_at": "2026-12-28T15:43:29.516303"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "bills_buy",
-    "rate": 286.34,
+    "rate": 286.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566337"
+    "scraped_at": "2026-12-28T15:43:29.516315"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "bills_sell",
-    "rate": 306.22,
+    "rate": 306.96,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566339"
+    "scraped_at": "2026-12-28T15:43:29.516318"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_buy",
-    "rate": 286.34,
+    "rate": 286.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566341"
+    "scraped_at": "2026-12-28T15:43:29.516320"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_sell",
-    "rate": 306.22,
+    "rate": 306.96,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566344"
+    "scraped_at": "2026-12-28T15:43:29.516322"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "cash_buy",
-    "rate": 286.34,
+    "rate": 286.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566346"
+    "scraped_at": "2026-12-28T15:43:29.516324"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "cash_sell",
-    "rate": 306.22,
+    "rate": 306.96,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566348"
+    "scraped_at": "2026-12-28T15:43:29.516326"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "MXN",
     "currency_name": "Mexican Peso",
     "transaction_type": "bills_buy",
-    "rate": 4.53,
+    "rate": 4.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566362"
+    "scraped_at": "2026-12-28T15:43:29.516339"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "MXN",
     "currency_name": "Mexican Peso",
     "transaction_type": "bills_sell",
-    "rate": 4.78,
+    "rate": 4.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566364"
+    "scraped_at": "2026-12-28T15:43:29.516341"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "MXN",
     "currency_name": "Mexican Peso",
     "transaction_type": "tt_buy",
-    "rate": 4.53,
+    "rate": 4.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566367"
+    "scraped_at": "2026-12-28T15:43:29.516343"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "MXN",
     "currency_name": "Mexican Peso",
     "transaction_type": "tt_sell",
-    "rate": 4.78,
+    "rate": 4.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566369"
+    "scraped_at": "2026-12-28T15:43:29.516345"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "bills_buy",
-    "rate": 9.11,
+    "rate": 9.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566388"
+    "scraped_at": "2026-12-28T15:43:29.516363"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "bills_sell",
-    "rate": 9.58,
+    "rate": 9.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566390"
+    "scraped_at": "2026-12-28T15:43:29.516365"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "tt_buy",
-    "rate": 9.11,
+    "rate": 9.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566393"
+    "scraped_at": "2026-12-28T15:43:29.516368"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "tt_sell",
-    "rate": 9.58,
+    "rate": 9.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566395"
+    "scraped_at": "2026-12-28T15:43:29.516370"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "cash_buy",
-    "rate": 9.11,
+    "rate": 9.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566397"
+    "scraped_at": "2026-12-28T15:43:29.516372"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "cash_sell",
-    "rate": 9.58,
+    "rate": 9.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566400"
+    "scraped_at": "2026-12-28T15:43:29.516374"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "bills_buy",
-    "rate": 234.23,
+    "rate": 235.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566413"
+    "scraped_at": "2026-12-28T15:43:29.516387"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "bills_sell",
-    "rate": 247.6,
+    "rate": 248.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566416"
+    "scraped_at": "2026-12-28T15:43:29.516389"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "tt_buy",
-    "rate": 234.23,
+    "rate": 235.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566420"
+    "scraped_at": "2026-12-28T15:43:29.516393"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "tt_sell",
-    "rate": 247.6,
+    "rate": 248.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566422"
+    "scraped_at": "2026-12-28T15:43:29.516395"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "cash_buy",
-    "rate": 234.23,
+    "rate": 235.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566424"
+    "scraped_at": "2026-12-28T15:43:29.516397"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "cash_sell",
-    "rate": 247.6,
+    "rate": 248.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566427"
+    "scraped_at": "2026-12-28T15:43:29.516399"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "bills_buy",
-    "rate": 24.72,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566440"
+    "scraped_at": "2026-12-28T15:43:29.516412"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "bills_sell",
-    "rate": 26.17,
+    "rate": 26.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566443"
+    "scraped_at": "2026-12-28T15:43:29.516415"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "tt_buy",
-    "rate": 24.72,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566445"
+    "scraped_at": "2026-12-28T15:43:29.516417"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "tt_sell",
-    "rate": 26.17,
+    "rate": 26.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566448"
+    "scraped_at": "2026-12-28T15:43:29.516419"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "bills_buy",
-    "rate": 24.02,
+    "rate": 24.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566465"
+    "scraped_at": "2026-12-28T15:43:29.516435"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "bills_sell",
-    "rate": 25.42,
+    "rate": 25.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566469"
+    "scraped_at": "2026-12-28T15:43:29.516437"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_buy",
-    "rate": 24.02,
+    "rate": 24.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566472"
+    "scraped_at": "2026-12-28T15:43:29.516439"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_sell",
-    "rate": 25.42,
+    "rate": 25.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566474"
+    "scraped_at": "2026-12-28T15:43:29.516441"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "cash_buy",
-    "rate": 24.02,
+    "rate": 24.09,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566476"
+    "scraped_at": "2026-12-28T15:43:29.516443"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "cash_sell",
-    "rate": 25.42,
+    "rate": 25.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566480"
+    "scraped_at": "2026-12-28T15:43:29.516447"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "bills_buy",
-    "rate": 8.63,
+    "rate": 8.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566495"
+    "scraped_at": "2026-12-28T15:43:29.516461"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "bills_sell",
-    "rate": 9.07,
+    "rate": 9.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566498"
+    "scraped_at": "2026-12-28T15:43:29.516463"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "tt_buy",
-    "rate": 8.63,
+    "rate": 8.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566500"
+    "scraped_at": "2026-12-28T15:43:29.516465"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "tt_sell",
-    "rate": 9.07,
+    "rate": 9.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566504"
+    "scraped_at": "2026-12-28T15:43:29.516467"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "cash_buy",
-    "rate": 8.63,
+    "rate": 8.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566506"
+    "scraped_at": "2026-12-28T15:43:29.516469"
   },
   {
     "bank_name": "HSBC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "cash_sell",
-    "rate": 9.07,
+    "rate": 9.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:10.566509"
+    "scraped_at": "2026-12-28T15:43:29.516471"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "tt_buy",
-    "rate": 91.21,
+    "rate": 91.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997609"
+    "scraped_at": "2026-12-28T15:43:40.986282"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "tt_sell",
-    "rate": 91.21,
+    "rate": 91.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997619"
+    "scraped_at": "2026-12-28T15:43:40.986293"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "card_buy",
-    "rate": 91.21,
+    "rate": 91.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997622"
+    "scraped_at": "2026-12-28T15:43:40.986296"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "USD",
     "currency_name": "United States Dollar",
     "transaction_type": "card_sell",
-    "rate": 91.21,
+    "rate": 91.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997625"
+    "scraped_at": "2026-12-28T15:43:40.986299"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "tt_buy",
-    "rate": 97.02,
+    "rate": 97.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997654"
+    "scraped_at": "2026-12-28T15:43:40.986328"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "tt_sell",
-    "rate": 97.02,
+    "rate": 97.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997657"
+    "scraped_at": "2026-12-28T15:43:40.986331"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "card_buy",
-    "rate": 97.02,
+    "rate": 97.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997660"
+    "scraped_at": "2026-12-28T15:43:40.986333"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "EUR",
     "currency_name": "Euro",
     "transaction_type": "card_sell",
-    "rate": 97.02,
+    "rate": 97.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997662"
+    "scraped_at": "2026-12-28T15:43:40.986335"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "tt_buy",
-    "rate": 115.48,
+    "rate": 116.27,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997686"
+    "scraped_at": "2026-12-28T15:43:40.986357"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "tt_sell",
-    "rate": 115.48,
+    "rate": 116.27,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997689"
+    "scraped_at": "2026-12-28T15:43:40.986360"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "card_buy",
-    "rate": 115.6,
+    "rate": 116.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997691"
+    "scraped_at": "2026-12-28T15:43:40.986362"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "GBP",
     "currency_name": "Great Britain Pound",
     "transaction_type": "card_sell",
-    "rate": 115.72,
+    "rate": 116.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997694"
+    "scraped_at": "2026-12-28T15:43:40.986365"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "tt_buy",
-    "rate": 59.0,
+    "rate": 59.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997713"
+    "scraped_at": "2026-12-28T15:43:40.986381"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "tt_sell",
-    "rate": 59.0,
+    "rate": 59.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997715"
+    "scraped_at": "2026-12-28T15:43:40.986384"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "card_buy",
-    "rate": 58.31,
+    "rate": 58.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997718"
+    "scraped_at": "2026-12-28T15:43:40.986386"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "card_sell",
-    "rate": 58.88,
+    "rate": 59.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997720"
+    "scraped_at": "2026-12-28T15:43:40.986388"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_buy",
-    "rate": 62.99,
+    "rate": 63.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997738"
+    "scraped_at": "2026-12-28T15:43:40.986404"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_sell",
-    "rate": 62.99,
+    "rate": 63.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997740"
+    "scraped_at": "2026-12-28T15:43:40.986406"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "card_buy",
-    "rate": 62.99,
+    "rate": 63.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997743"
+    "scraped_at": "2026-12-28T15:43:40.986408"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "card_sell",
-    "rate": 62.99,
+    "rate": 63.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997745"
+    "scraped_at": "2026-12-28T15:43:40.986410"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_buy",
-    "rate": 70.14,
+    "rate": 70.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997762"
+    "scraped_at": "2026-12-28T15:43:40.986425"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_sell",
-    "rate": 70.14,
+    "rate": 70.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997764"
+    "scraped_at": "2026-12-28T15:43:40.986428"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "card_buy",
-    "rate": 69.24,
+    "rate": 69.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997767"
+    "scraped_at": "2026-12-28T15:43:40.986430"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "card_sell",
-    "rate": 69.81,
+    "rate": 70.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997769"
+    "scraped_at": "2026-12-28T15:43:40.986432"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "tt_buy",
-    "rate": 0.5577000000000001,
+    "rate": 0.5589999999999999,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997785"
+    "scraped_at": "2026-12-28T15:43:40.986447"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "tt_sell",
-    "rate": 0.5577000000000001,
+    "rate": 0.5589999999999999,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997788"
+    "scraped_at": "2026-12-28T15:43:40.986450"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "card_buy",
-    "rate": 0.5474,
+    "rate": 0.5487,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997790"
+    "scraped_at": "2026-12-28T15:43:40.986452"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "card_sell",
-    "rate": 0.5577000000000001,
+    "rate": 0.5589999999999999,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997792"
+    "scraped_at": "2026-12-28T15:43:40.986454"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AED",
     "currency_name": "U.A.E Dirham",
     "transaction_type": "tt_buy",
-    "rate": 24.62,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997808"
+    "scraped_at": "2026-12-28T15:43:40.986469"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AED",
     "currency_name": "U.A.E Dirham",
     "transaction_type": "tt_sell",
-    "rate": 24.62,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997811"
+    "scraped_at": "2026-12-28T15:43:40.986471"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AED",
     "currency_name": "U.A.E Dirham",
     "transaction_type": "card_buy",
-    "rate": 24.62,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997813"
+    "scraped_at": "2026-12-28T15:43:40.986473"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "AED",
     "currency_name": "U.A.E Dirham",
     "transaction_type": "card_sell",
-    "rate": 24.62,
+    "rate": 24.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997816"
+    "scraped_at": "2026-12-28T15:43:40.986475"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_buy",
-    "rate": 105.05,
+    "rate": 105.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997843"
+    "scraped_at": "2026-12-28T15:43:40.986490"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_sell",
-    "rate": 105.05,
+    "rate": 105.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997846"
+    "scraped_at": "2026-12-28T15:43:40.986492"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "card_buy",
-    "rate": 105.05,
+    "rate": 105.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997848"
+    "scraped_at": "2026-12-28T15:43:40.986495"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "card_sell",
-    "rate": 105.05,
+    "rate": 105.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997851"
+    "scraped_at": "2026-12-28T15:43:40.986497"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_buy",
-    "rate": 23.96,
+    "rate": 24.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997869"
+    "scraped_at": "2026-12-28T15:43:40.986511"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_sell",
-    "rate": 23.96,
+    "rate": 24.15,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997871"
+    "scraped_at": "2026-12-28T15:43:40.986513"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "card_buy",
-    "rate": 23.8,
+    "rate": 23.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997876"
+    "scraped_at": "2026-12-28T15:43:40.986516"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "card_sell",
-    "rate": 23.88,
+    "rate": 24.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997878"
+    "scraped_at": "2026-12-28T15:43:40.986518"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "tt_buy",
-    "rate": 24.74,
+    "rate": 24.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997896"
+    "scraped_at": "2026-12-28T15:43:40.986536"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "tt_sell",
-    "rate": 24.74,
+    "rate": 24.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997898"
+    "scraped_at": "2026-12-28T15:43:40.986539"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "QAR",
     "currency_name": "Qatari Riyal",
     "transaction_type": "card_buy",
-    "rate": 22.49,
+    "rate": 22.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997901"
+    "scraped_at": "2026-12-28T15:43:40.986541"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SEK",
     "currency_name": "Swedish Kronor",
     "transaction_type": "tt_buy",
-    "rate": 8.54,
+    "rate": 8.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997927"
+    "scraped_at": "2026-12-28T15:43:40.986563"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SEK",
     "currency_name": "Swedish Kronor",
     "transaction_type": "tt_sell",
-    "rate": 8.54,
+    "rate": 8.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997929"
+    "scraped_at": "2026-12-28T15:43:40.986565"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "SEK",
     "currency_name": "Swedish Kronor",
     "transaction_type": "card_sell",
-    "rate": 8.54,
+    "rate": 8.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997935"
+    "scraped_at": "2026-12-28T15:43:40.986569"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "DKK",
     "currency_name": "Danish Kroner",
     "transaction_type": "tt_buy",
-    "rate": 12.78,
+    "rate": 12.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997952"
+    "scraped_at": "2026-12-28T15:43:40.986590"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "DKK",
     "currency_name": "Danish Kroner",
     "transaction_type": "tt_sell",
-    "rate": 12.78,
+    "rate": 12.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997954"
+    "scraped_at": "2026-12-28T15:43:40.986592"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "NOK",
     "currency_name": "Norwegian Kroner",
     "transaction_type": "tt_buy",
-    "rate": 8.98,
+    "rate": 9.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997974"
+    "scraped_at": "2026-12-28T15:43:40.986611"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "NOK",
     "currency_name": "Norwegian Kroner",
     "transaction_type": "tt_sell",
-    "rate": 8.98,
+    "rate": 9.03,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997977"
+    "scraped_at": "2026-12-28T15:43:40.986613"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_buy",
-    "rate": 48.78,
+    "rate": 49.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.997998"
+    "scraped_at": "2026-12-28T15:43:40.986632"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_sell",
-    "rate": 48.78,
+    "rate": 49.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998000"
+    "scraped_at": "2026-12-28T15:43:40.986634"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "card_sell",
-    "rate": 48.2,
+    "rate": 48.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998005"
+    "scraped_at": "2026-12-28T15:43:40.986638"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_buy",
-    "rate": 11.49,
+    "rate": 11.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998023"
+    "scraped_at": "2026-12-28T15:43:40.986653"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_sell",
-    "rate": 11.49,
+    "rate": 11.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998025"
+    "scraped_at": "2026-12-28T15:43:40.986655"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "card_buy",
-    "rate": 11.12,
+    "rate": 11.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998028"
+    "scraped_at": "2026-12-28T15:43:40.986657"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "card_sell",
-    "rate": 11.45,
+    "rate": 11.54,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998030"
+    "scraped_at": "2026-12-28T15:43:40.986660"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_buy",
-    "rate": 285.52,
+    "rate": 287.73,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998047"
+    "scraped_at": "2026-12-28T15:43:40.986675"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_sell",
-    "rate": 285.52,
+    "rate": 287.73,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998049"
+    "scraped_at": "2026-12-28T15:43:40.986677"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "card_buy",
-    "rate": 272.07,
+    "rate": 274.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998052"
+    "scraped_at": "2026-12-28T15:43:40.986679"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "tt_buy",
-    "rate": 2.64,
+    "rate": 2.65,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998070"
+    "scraped_at": "2026-12-28T15:43:40.986695"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "tt_sell",
-    "rate": 2.64,
+    "rate": 2.65,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998073"
+    "scraped_at": "2026-12-28T15:43:40.986697"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "card_buy",
-    "rate": 2.55,
+    "rate": 2.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998075"
+    "scraped_at": "2026-12-28T15:43:40.986700"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "card_sell",
-    "rate": 2.63,
+    "rate": 2.65,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998078"
+    "scraped_at": "2026-12-28T15:43:40.986702"
   },
   {
     "bank_name": "ICICI",
@@ -1662,7 +1662,7 @@
     "transaction_type": "tt_buy",
     "rate": 4.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998094"
+    "scraped_at": "2026-12-28T15:43:40.986717"
   },
   {
     "bank_name": "ICICI",
@@ -1671,7 +1671,7 @@
     "transaction_type": "tt_sell",
     "rate": 4.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998097"
+    "scraped_at": "2026-12-28T15:43:40.986719"
   },
   {
     "bank_name": "ICICI",
@@ -1680,1429 +1680,1429 @@
     "transaction_type": "card_sell",
     "rate": 4.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998101"
+    "scraped_at": "2026-12-28T15:43:40.986723"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "OMR",
     "currency_name": "Omani Riyal",
     "transaction_type": "tt_buy",
-    "rate": 234.02,
+    "rate": 235.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998118"
+    "scraped_at": "2026-12-28T15:43:40.986737"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "OMR",
     "currency_name": "Omani Riyal",
     "transaction_type": "tt_sell",
-    "rate": 234.02,
+    "rate": 235.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998120"
+    "scraped_at": "2026-12-28T15:43:40.986739"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "KRW",
     "currency_name": "Korean Won",
     "transaction_type": "tt_buy",
-    "rate": 0.0663,
+    "rate": 0.0666,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998140"
+    "scraped_at": "2026-12-28T15:43:40.986758"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "KRW",
     "currency_name": "Korean Won",
     "transaction_type": "tt_sell",
-    "rate": 0.0663,
+    "rate": 0.0666,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998143"
+    "scraped_at": "2026-12-28T15:43:40.986760"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "tt_buy",
-    "rate": 13.24,
+    "rate": 13.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998165"
+    "scraped_at": "2026-12-28T15:43:40.986778"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan",
     "transaction_type": "tt_sell",
-    "rate": 13.24,
+    "rate": 13.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998167"
+    "scraped_at": "2026-12-28T15:43:40.986780"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "PLN",
     "currency_name": "Polish Zloty",
     "transaction_type": "tt_buy",
-    "rate": 21.54,
+    "rate": 21.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998189"
+    "scraped_at": "2026-12-28T15:43:40.986798"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "PLN",
     "currency_name": "Polish Zloty",
     "transaction_type": "tt_sell",
-    "rate": 21.54,
+    "rate": 21.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998191"
+    "scraped_at": "2026-12-28T15:43:40.986800"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_buy",
-    "rate": 238.25,
+    "rate": 240.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998210"
+    "scraped_at": "2026-12-28T15:43:40.986820"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_sell",
-    "rate": 238.25,
+    "rate": 240.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998213"
+    "scraped_at": "2026-12-28T15:43:40.986822"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "MYR",
     "currency_name": "Malaysian Ringgit",
     "transaction_type": "tt_buy",
-    "rate": 21.32,
+    "rate": 21.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998234"
+    "scraped_at": "2026-12-28T15:43:40.986841"
   },
   {
     "bank_name": "ICICI",
     "currency_code": "MYR",
     "currency_name": "Malaysian Ringgit",
     "transaction_type": "tt_sell",
-    "rate": 21.32,
+    "rate": 21.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:45:18.998236"
+    "scraped_at": "2026-12-28T15:43:40.986843"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "cash_buy",
-    "rate": 23.56,
+    "rate": 23.74,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446149"
+    "scraped_at": "2026-12-28T15:49:09.148276"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "cash_sell",
-    "rate": 27.51,
+    "rate": 27.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446159"
+    "scraped_at": "2026-12-28T15:49:09.148288"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "bills_buy",
-    "rate": 24.34,
+    "rate": 24.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446164"
+    "scraped_at": "2026-12-28T15:49:09.148294"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "bills_sell",
-    "rate": 26.19,
+    "rate": 26.39,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446167"
+    "scraped_at": "2026-12-28T15:49:09.148297"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "tt_buy",
-    "rate": 24.48,
+    "rate": 24.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446170"
+    "scraped_at": "2026-12-28T15:49:09.148300"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "tt_sell",
-    "rate": 26.05,
+    "rate": 26.25,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446174"
+    "scraped_at": "2026-12-28T15:49:09.148304"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "card_buy",
-    "rate": 24.38,
+    "rate": 24.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446177"
+    "scraped_at": "2026-12-28T15:49:09.148307"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AED",
     "currency_name": "UAE Dirham",
     "transaction_type": "card_sell",
-    "rate": 26.15,
+    "rate": 26.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446180"
+    "scraped_at": "2026-12-28T15:49:09.148310"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "cash_buy",
-    "rate": 57.84,
+    "rate": 58.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446194"
+    "scraped_at": "2026-12-28T15:49:09.148327"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "cash_sell",
-    "rate": 64.89,
+    "rate": 65.1,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446196"
+    "scraped_at": "2026-12-28T15:49:09.148329"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "bills_buy",
-    "rate": 57.91,
+    "rate": 58.11,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446198"
+    "scraped_at": "2026-12-28T15:49:09.148331"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "bills_sell",
-    "rate": 63.03,
+    "rate": 63.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446201"
+    "scraped_at": "2026-12-28T15:49:09.148334"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "tt_buy",
-    "rate": 58.24,
+    "rate": 58.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446202"
+    "scraped_at": "2026-12-28T15:49:09.148336"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "tt_sell",
-    "rate": 62.7,
+    "rate": 62.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446205"
+    "scraped_at": "2026-12-28T15:49:09.148338"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "card_buy",
-    "rate": 58.06,
+    "rate": 58.26,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446207"
+    "scraped_at": "2026-12-28T15:49:09.148340"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "card_sell",
-    "rate": 62.88,
+    "rate": 63.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446209"
+    "scraped_at": "2026-12-28T15:49:09.148341"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "AUD",
     "currency_name": "Australian Dollar",
     "transaction_type": "bills_sell",
-    "rate": 63.03,
+    "rate": 63.24,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446211"
+    "scraped_at": "2026-12-28T15:49:09.148344"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "cash_buy",
-    "rate": 61.84,
+    "rate": 62.29,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446218"
+    "scraped_at": "2026-12-28T15:49:09.148352"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "cash_sell",
-    "rate": 68.11,
+    "rate": 68.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446220"
+    "scraped_at": "2026-12-28T15:49:09.148353"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "bills_buy",
-    "rate": 62.41,
+    "rate": 62.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446222"
+    "scraped_at": "2026-12-28T15:49:09.148355"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "bills_sell",
-    "rate": 66.87,
+    "rate": 67.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446224"
+    "scraped_at": "2026-12-28T15:49:09.148357"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_buy",
-    "rate": 62.77,
+    "rate": 63.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446226"
+    "scraped_at": "2026-12-28T15:49:09.148358"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "tt_sell",
-    "rate": 66.52,
+    "rate": 67.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446228"
+    "scraped_at": "2026-12-28T15:49:09.148360"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "card_buy",
-    "rate": 62.57,
+    "rate": 63.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446229"
+    "scraped_at": "2026-12-28T15:49:09.148362"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "card_sell",
-    "rate": 66.71,
+    "rate": 67.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446231"
+    "scraped_at": "2026-12-28T15:49:09.148364"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CAD",
     "currency_name": "Canadian Dollar",
     "transaction_type": "bills_sell",
-    "rate": 66.87,
+    "rate": 67.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446234"
+    "scraped_at": "2026-12-28T15:49:09.148366"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "cash_buy",
-    "rate": 101.61,
+    "rate": 102.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446240"
+    "scraped_at": "2026-12-28T15:49:09.148372"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "cash_sell",
-    "rate": 113.18,
+    "rate": 113.93,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446242"
+    "scraped_at": "2026-12-28T15:49:09.148373"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "bills_buy",
-    "rate": 103.97,
+    "rate": 104.71,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446243"
+    "scraped_at": "2026-12-28T15:49:09.148375"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "bills_sell",
-    "rate": 110.77,
+    "rate": 111.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446245"
+    "scraped_at": "2026-12-28T15:49:09.148377"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_buy",
-    "rate": 104.56,
+    "rate": 105.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446247"
+    "scraped_at": "2026-12-28T15:49:09.148378"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "tt_sell",
-    "rate": 110.18,
+    "rate": 110.91,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446249"
+    "scraped_at": "2026-12-28T15:49:09.148380"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "card_buy",
-    "rate": 104.24,
+    "rate": 104.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446251"
+    "scraped_at": "2026-12-28T15:49:09.148382"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CHF",
     "currency_name": "Swiss Franc",
     "transaction_type": "card_sell",
-    "rate": 110.5,
+    "rate": 111.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446253"
+    "scraped_at": "2026-12-28T15:49:09.148383"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "bills_buy",
-    "rate": 12.73,
+    "rate": 12.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446264"
+    "scraped_at": "2026-12-28T15:49:09.148395"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "bills_sell",
-    "rate": 13.8,
+    "rate": 13.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446265"
+    "scraped_at": "2026-12-28T15:49:09.148397"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "DKK",
     "currency_name": "Danish Krone",
     "transaction_type": "tt_buy",
-    "rate": 12.8,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446267"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "DKK",
-    "currency_name": "Danish Krone",
-    "transaction_type": "tt_sell",
-    "rate": 13.72,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446269"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "DKK",
-    "currency_name": "Danish Krone",
-    "transaction_type": "card_buy",
-    "rate": 12.75,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446271"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "DKK",
-    "currency_name": "Danish Krone",
-    "transaction_type": "card_sell",
-    "rate": 13.78,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446273"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "cash_buy",
-    "rate": 96.36,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446276"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "cash_sell",
-    "rate": 103.99,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446278"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "bills_buy",
-    "rate": 96.49,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446280"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "bills_sell",
-    "rate": 101.84,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446282"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "tt_buy",
-    "rate": 97.03,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446284"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "tt_sell",
-    "rate": 101.3,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446286"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "card_buy",
-    "rate": 96.74,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446287"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "card_sell",
-    "rate": 101.59,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446289"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "EUR",
-    "currency_name": "Euro",
-    "transaction_type": "bills_sell",
-    "rate": 101.84,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446292"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "cash_buy",
-    "rate": 114.86,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446297"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "cash_sell",
-    "rate": 122.92,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446298"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "bills_buy",
-    "rate": 114.56,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446300"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "bills_sell",
-    "rate": 122.46,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446302"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "tt_buy",
-    "rate": 115.22,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446304"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "tt_sell",
-    "rate": 121.81,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446306"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "card_buy",
-    "rate": 114.86,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446308"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "card_sell",
-    "rate": 122.16,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446309"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "GBP",
-    "currency_name": "British Pound",
-    "transaction_type": "bills_sell",
-    "rate": 122.46,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446312"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "HKD",
-    "currency_name": "Hong Kong Dollar",
-    "transaction_type": "cash_buy",
-    "rate": 10.9,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446318"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "HKD",
-    "currency_name": "Hong Kong Dollar",
-    "transaction_type": "cash_sell",
     "rate": 12.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446319"
+    "scraped_at": "2026-12-28T15:49:09.148398"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "DKK",
+    "currency_name": "Danish Krone",
+    "transaction_type": "tt_sell",
+    "rate": 13.83,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148400"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "DKK",
+    "currency_name": "Danish Krone",
+    "transaction_type": "card_buy",
+    "rate": 12.85,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148402"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "DKK",
+    "currency_name": "Danish Krone",
+    "transaction_type": "card_sell",
+    "rate": 13.88,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148404"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "cash_buy",
+    "rate": 97.07,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148408"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "cash_sell",
+    "rate": 104.76,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148410"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "bills_buy",
+    "rate": 97.2,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148412"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "bills_sell",
+    "rate": 102.59,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148414"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "tt_buy",
+    "rate": 97.75,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148415"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "tt_sell",
+    "rate": 102.04,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148417"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "card_buy",
+    "rate": 97.45,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148419"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "card_sell",
+    "rate": 102.34,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148420"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "transaction_type": "bills_sell",
+    "rate": 102.59,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148423"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "cash_buy",
+    "rate": 115.68,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148428"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "cash_sell",
+    "rate": 123.78,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148430"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "bills_buy",
+    "rate": 115.38,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148431"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "bills_sell",
+    "rate": 123.31,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148433"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "tt_buy",
+    "rate": 116.04,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148435"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "tt_sell",
+    "rate": 122.66,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148437"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "card_buy",
+    "rate": 115.68,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148438"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "card_sell",
+    "rate": 123.02,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148440"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "GBP",
+    "currency_name": "British Pound",
+    "transaction_type": "bills_sell",
+    "rate": 123.31,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148442"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "HKD",
+    "currency_name": "Hong Kong Dollar",
+    "transaction_type": "cash_buy",
+    "rate": 10.98,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148448"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "HKD",
+    "currency_name": "Hong Kong Dollar",
+    "transaction_type": "cash_sell",
+    "rate": 12.99,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148450"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "bills_buy",
-    "rate": 11.41,
+    "rate": 11.49,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446321"
+    "scraped_at": "2026-12-28T15:49:09.148451"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "bills_sell",
-    "rate": 12.27,
+    "rate": 12.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446323"
+    "scraped_at": "2026-12-28T15:49:09.148453"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_buy",
-    "rate": 11.48,
+    "rate": 11.56,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446325"
+    "scraped_at": "2026-12-28T15:49:09.148455"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "tt_sell",
-    "rate": 12.21,
+    "rate": 12.29,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446326"
+    "scraped_at": "2026-12-28T15:49:09.148457"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "card_buy",
-    "rate": 11.43,
+    "rate": 11.51,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446328"
+    "scraped_at": "2026-12-28T15:49:09.148458"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "card_sell",
-    "rate": 12.25,
+    "rate": 12.34,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446330"
+    "scraped_at": "2026-12-28T15:49:09.148460"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "HKD",
     "currency_name": "Hong Kong Dollar",
     "transaction_type": "bills_sell",
-    "rate": 12.27,
+    "rate": 12.36,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446332"
+    "scraped_at": "2026-12-28T15:49:09.148462"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "cash_buy",
-    "rate": 0.5392,
+    "rate": 0.5401,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446338"
+    "scraped_at": "2026-12-28T15:49:09.148468"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "cash_sell",
-    "rate": 0.6078,
+    "rate": 0.6088,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446340"
+    "scraped_at": "2026-12-28T15:49:09.148469"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "bills_buy",
-    "rate": 0.5478,
+    "rate": 0.5488,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446342"
+    "scraped_at": "2026-12-28T15:49:09.148471"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "bills_sell",
-    "rate": 0.5992,
+    "rate": 0.6002,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446343"
+    "scraped_at": "2026-12-28T15:49:09.148473"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "tt_buy",
-    "rate": 0.551,
+    "rate": 0.5519,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446345"
+    "scraped_at": "2026-12-28T15:49:09.148474"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "tt_sell",
-    "rate": 0.5961,
+    "rate": 0.5971,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446347"
+    "scraped_at": "2026-12-28T15:49:09.148476"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "card_buy",
-    "rate": 0.5493,
+    "rate": 0.5502,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446349"
+    "scraped_at": "2026-12-28T15:49:09.148477"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "card_sell",
-    "rate": 0.5978,
+    "rate": 0.5988,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446351"
+    "scraped_at": "2026-12-28T15:49:09.148479"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "JPY",
     "currency_name": "Japanese Yen",
     "transaction_type": "bills_sell",
-    "rate": 0.5992,
+    "rate": 0.6002,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446352"
+    "scraped_at": "2026-12-28T15:49:09.148481"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KRW",
     "currency_name": "South Korean Won",
     "transaction_type": "bills_buy",
-    "rate": 0.0658,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446359"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "KRW",
-    "currency_name": "South Korean Won",
-    "transaction_type": "bills_sell",
-    "rate": 0.0731,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446361"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "KRW",
-    "currency_name": "South Korean Won",
-    "transaction_type": "tt_buy",
     "rate": 0.0662,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446363"
+    "scraped_at": "2026-12-28T15:49:09.148487"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "KRW",
+    "currency_name": "South Korean Won",
+    "transaction_type": "bills_sell",
+    "rate": 0.0735,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148489"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "KRW",
+    "currency_name": "South Korean Won",
+    "transaction_type": "tt_buy",
+    "rate": 0.0666,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148491"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KRW",
     "currency_name": "South Korean Won",
     "transaction_type": "tt_sell",
-    "rate": 0.0727,
+    "rate": 0.0731,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446364"
+    "scraped_at": "2026-12-28T15:49:09.148493"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KRW",
     "currency_name": "South Korean Won",
     "transaction_type": "card_buy",
-    "rate": 0.0659,
+    "rate": 0.0663,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446366"
+    "scraped_at": "2026-12-28T15:49:09.148494"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KRW",
     "currency_name": "South Korean Won",
     "transaction_type": "card_sell",
-    "rate": 0.0729,
+    "rate": 0.0734,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446368"
+    "scraped_at": "2026-12-28T15:49:09.148496"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "MYR",
     "currency_name": "Malaysian Ringgit",
     "transaction_type": "card_buy",
-    "rate": 21.28,
+    "rate": 21.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446375"
+    "scraped_at": "2026-12-28T15:49:09.148503"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "bills_buy",
-    "rate": 8.84,
+    "rate": 8.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446381"
+    "scraped_at": "2026-12-28T15:49:09.148509"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "bills_sell",
-    "rate": 9.85,
+    "rate": 9.88,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446383"
+    "scraped_at": "2026-12-28T15:49:09.148511"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "tt_buy",
-    "rate": 8.89,
+    "rate": 8.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446385"
+    "scraped_at": "2026-12-28T15:49:09.148513"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NOK",
     "currency_name": "Norwegian Krone",
     "transaction_type": "tt_sell",
-    "rate": 9.8,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446386"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "NOK",
-    "currency_name": "Norwegian Krone",
-    "transaction_type": "card_buy",
-    "rate": 8.85,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446388"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "NOK",
-    "currency_name": "Norwegian Krone",
-    "transaction_type": "card_sell",
     "rate": 9.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446390"
+    "scraped_at": "2026-12-28T15:49:09.148515"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "NOK",
+    "currency_name": "Norwegian Krone",
+    "transaction_type": "card_buy",
+    "rate": 8.88,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148516"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "NOK",
+    "currency_name": "Norwegian Krone",
+    "transaction_type": "card_sell",
+    "rate": 9.87,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148518"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "cash_buy",
-    "rate": 45.78,
+    "rate": 45.99,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446395"
+    "scraped_at": "2026-12-28T15:49:09.148522"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "cash_sell",
-    "rate": 54.67,
+    "rate": 54.92,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446396"
+    "scraped_at": "2026-12-28T15:49:09.148523"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "bills_buy",
-    "rate": 47.59,
+    "rate": 47.8,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446398"
+    "scraped_at": "2026-12-28T15:49:09.148525"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "bills_sell",
-    "rate": 52.37,
+    "rate": 52.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446400"
+    "scraped_at": "2026-12-28T15:49:09.148527"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_buy",
-    "rate": 47.86,
+    "rate": 48.07,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446402"
+    "scraped_at": "2026-12-28T15:49:09.148528"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "tt_sell",
-    "rate": 52.09,
+    "rate": 52.33,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446403"
+    "scraped_at": "2026-12-28T15:49:09.148530"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "card_buy",
-    "rate": 47.66,
+    "rate": 47.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446405"
+    "scraped_at": "2026-12-28T15:49:09.148532"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "card_sell",
-    "rate": 52.29,
+    "rate": 52.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446407"
+    "scraped_at": "2026-12-28T15:49:09.148534"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "NZD",
     "currency_name": "New Zealand Dollar",
     "transaction_type": "bills_sell",
-    "rate": 52.37,
+    "rate": 52.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446409"
+    "scraped_at": "2026-12-28T15:49:09.148536"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "cash_buy",
-    "rate": 226.63,
+    "rate": 228.44,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446417"
+    "scraped_at": "2026-12-28T15:49:09.148544"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "cash_sell",
-    "rate": 260.21,
+    "rate": 262.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446418"
+    "scraped_at": "2026-12-28T15:49:09.148545"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "bills_buy",
-    "rate": 231.85,
+    "rate": 233.71,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446420"
+    "scraped_at": "2026-12-28T15:49:09.148547"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "bills_sell",
-    "rate": 250.18,
+    "rate": 252.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446422"
+    "scraped_at": "2026-12-28T15:49:09.148549"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "tt_buy",
-    "rate": 233.18,
+    "rate": 235.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446424"
+    "scraped_at": "2026-12-28T15:49:09.148550"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "tt_sell",
-    "rate": 248.85,
+    "rate": 250.72,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446425"
+    "scraped_at": "2026-12-28T15:49:09.148552"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "card_buy",
-    "rate": 232.22,
+    "rate": 234.08,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446427"
+    "scraped_at": "2026-12-28T15:49:09.148554"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "OMR",
     "currency_name": "Omani Rial",
     "transaction_type": "card_sell",
-    "rate": 249.82,
+    "rate": 251.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446429"
+    "scraped_at": "2026-12-28T15:49:09.148555"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "cash_buy",
-    "rate": 23.27,
+    "rate": 23.43,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446432"
+    "scraped_at": "2026-12-28T15:49:09.148558"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "cash_sell",
-    "rate": 26.71,
+    "rate": 26.9,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446434"
+    "scraped_at": "2026-12-28T15:49:09.148560"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "bills_buy",
-    "rate": 23.83,
+    "rate": 24.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446436"
+    "scraped_at": "2026-12-28T15:49:09.148562"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "bills_sell",
-    "rate": 25.65,
+    "rate": 25.83,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446438"
+    "scraped_at": "2026-12-28T15:49:09.148564"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_buy",
-    "rate": 23.97,
+    "rate": 24.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446439"
+    "scraped_at": "2026-12-28T15:49:09.148566"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "tt_sell",
-    "rate": 25.51,
+    "rate": 25.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446441"
+    "scraped_at": "2026-12-28T15:49:09.148568"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "card_buy",
-    "rate": 23.87,
+    "rate": 24.04,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446443"
+    "scraped_at": "2026-12-28T15:49:09.148569"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SAR",
     "currency_name": "Saudi Riyal",
     "transaction_type": "card_sell",
-    "rate": 25.61,
+    "rate": 25.79,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446445"
+    "scraped_at": "2026-12-28T15:49:09.148571"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "bills_buy",
-    "rate": 8.38,
+    "rate": 8.41,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446449"
+    "scraped_at": "2026-12-28T15:49:09.148574"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "bills_sell",
-    "rate": 9.32,
+    "rate": 9.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446450"
+    "scraped_at": "2026-12-28T15:49:09.148576"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "tt_buy",
-    "rate": 8.43,
+    "rate": 8.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446452"
+    "scraped_at": "2026-12-28T15:49:09.148578"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SEK",
     "currency_name": "Swedish Krona",
     "transaction_type": "tt_sell",
-    "rate": 9.27,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446454"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "SEK",
-    "currency_name": "Swedish Krona",
-    "transaction_type": "card_buy",
-    "rate": 8.39,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446456"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "SEK",
-    "currency_name": "Swedish Krona",
-    "transaction_type": "card_sell",
     "rate": 9.3,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446457"
+    "scraped_at": "2026-12-28T15:49:09.148579"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "SEK",
+    "currency_name": "Swedish Krona",
+    "transaction_type": "card_buy",
+    "rate": 8.42,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148581"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "SEK",
+    "currency_name": "Swedish Krona",
+    "transaction_type": "card_sell",
+    "rate": 9.34,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148582"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "cash_buy",
-    "rate": 66.46,
+    "rate": 66.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446461"
+    "scraped_at": "2026-12-28T15:49:09.148585"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "cash_sell",
-    "rate": 76.39,
+    "rate": 76.82,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446462"
+    "scraped_at": "2026-12-28T15:49:09.148587"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "bills_buy",
-    "rate": 69.71,
+    "rate": 70.14,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446464"
+    "scraped_at": "2026-12-28T15:49:09.148589"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "bills_sell",
-    "rate": 73.14,
+    "rate": 73.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446466"
+    "scraped_at": "2026-12-28T15:49:09.148590"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_buy",
-    "rate": 70.1,
+    "rate": 70.53,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446468"
+    "scraped_at": "2026-12-28T15:49:09.148592"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "tt_sell",
-    "rate": 72.74,
+    "rate": 73.16,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446469"
+    "scraped_at": "2026-12-28T15:49:09.148594"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "card_buy",
-    "rate": 69.89,
+    "rate": 70.32,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446471"
+    "scraped_at": "2026-12-28T15:49:09.148596"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "card_sell",
-    "rate": 72.96,
+    "rate": 73.37,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446473"
+    "scraped_at": "2026-12-28T15:49:09.148598"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "SGD",
     "currency_name": "Singapore Dollar",
     "transaction_type": "bills_sell",
-    "rate": 73.14,
+    "rate": 73.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446475"
+    "scraped_at": "2026-12-28T15:49:09.148600"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "cash_buy",
-    "rate": 2.49,
+    "rate": 2.5,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446478"
+    "scraped_at": "2026-12-28T15:49:09.148603"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "cash_sell",
-    "rate": 3.0,
+    "rate": 3.01,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446480"
+    "scraped_at": "2026-12-28T15:49:09.148604"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "bills_buy",
-    "rate": 2.61,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446482"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "THB",
-    "currency_name": "Thai Baht",
-    "transaction_type": "bills_sell",
-    "rate": 2.84,
-    "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446483"
-  },
-  {
-    "bank_name": "HDFC",
-    "currency_code": "THB",
-    "currency_name": "Thai Baht",
-    "transaction_type": "tt_buy",
     "rate": 2.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446485"
+    "scraped_at": "2026-12-28T15:49:09.148606"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "THB",
+    "currency_name": "Thai Baht",
+    "transaction_type": "bills_sell",
+    "rate": 2.86,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148608"
+  },
+  {
+    "bank_name": "HDFC",
+    "currency_code": "THB",
+    "currency_name": "Thai Baht",
+    "transaction_type": "tt_buy",
+    "rate": 2.64,
+    "base_currency": "INR",
+    "scraped_at": "2026-12-28T15:49:09.148609"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "tt_sell",
-    "rate": 2.83,
+    "rate": 2.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446487"
+    "scraped_at": "2026-12-28T15:49:09.148611"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "card_buy",
-    "rate": 2.62,
+    "rate": 2.63,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446489"
+    "scraped_at": "2026-12-28T15:49:09.148613"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "THB",
     "currency_name": "Thai Baht",
     "transaction_type": "card_sell",
-    "rate": 2.84,
+    "rate": 2.85,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446490"
+    "scraped_at": "2026-12-28T15:49:09.148615"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "cash_buy",
-    "rate": 90.35,
+    "rate": 91.05,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446494"
+    "scraped_at": "2026-12-28T15:49:09.148618"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "cash_sell",
-    "rate": 95.23,
+    "rate": 95.97,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446495"
+    "scraped_at": "2026-12-28T15:49:09.148620"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "bills_buy",
-    "rate": 90.62,
+    "rate": 91.32,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446497"
+    "scraped_at": "2026-12-28T15:49:09.148621"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "bills_sell",
-    "rate": 94.96,
+    "rate": 95.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446499"
+    "scraped_at": "2026-12-28T15:49:09.148623"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "tt_buy",
-    "rate": 91.13,
+    "rate": 91.84,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446500"
+    "scraped_at": "2026-12-28T15:49:09.148624"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "tt_sell",
-    "rate": 94.45,
+    "rate": 95.18,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446502"
+    "scraped_at": "2026-12-28T15:49:09.148626"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "card_buy",
-    "rate": 90.85,
+    "rate": 91.55,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446504"
+    "scraped_at": "2026-12-28T15:49:09.148628"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "card_sell",
-    "rate": 94.73,
+    "rate": 95.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446506"
+    "scraped_at": "2026-12-28T15:49:09.148629"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "USD",
     "currency_name": "US Dollar",
     "transaction_type": "bills_sell",
-    "rate": 94.96,
+    "rate": 95.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446508"
+    "scraped_at": "2026-12-28T15:49:09.148631"
   },
   {
     "bank_name": "HDFC",
@@ -3111,7 +3111,7 @@
     "transaction_type": "cash_buy",
     "rate": 4.75,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446511"
+    "scraped_at": "2026-12-28T15:49:09.148634"
   },
   {
     "bank_name": "HDFC",
@@ -3120,7 +3120,7 @@
     "transaction_type": "cash_sell",
     "rate": 5.81,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446512"
+    "scraped_at": "2026-12-28T15:49:09.148636"
   },
   {
     "bank_name": "HDFC",
@@ -3129,7 +3129,7 @@
     "transaction_type": "bills_buy",
     "rate": 4.97,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446514"
+    "scraped_at": "2026-12-28T15:49:09.148637"
   },
   {
     "bank_name": "HDFC",
@@ -3138,7 +3138,7 @@
     "transaction_type": "bills_sell",
     "rate": 5.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446516"
+    "scraped_at": "2026-12-28T15:49:09.148639"
   },
   {
     "bank_name": "HDFC",
@@ -3147,16 +3147,16 @@
     "transaction_type": "tt_buy",
     "rate": 5.0,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446517"
+    "scraped_at": "2026-12-28T15:49:09.148641"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "ZAR",
     "currency_name": "South African Rand",
     "transaction_type": "tt_sell",
-    "rate": 5.46,
+    "rate": 5.45,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446519"
+    "scraped_at": "2026-12-28T15:49:09.148642"
   },
   {
     "bank_name": "HDFC",
@@ -3165,7 +3165,7 @@
     "transaction_type": "card_buy",
     "rate": 4.98,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446521"
+    "scraped_at": "2026-12-28T15:49:09.148644"
   },
   {
     "bank_name": "HDFC",
@@ -3174,231 +3174,231 @@
     "transaction_type": "card_sell",
     "rate": 5.48,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446523"
+    "scraped_at": "2026-12-28T15:49:09.148646"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "TRY",
     "currency_name": "TRY",
     "transaction_type": "card_buy",
-    "rate": 1.65,
+    "rate": 1.67,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446529"
+    "scraped_at": "2026-12-28T15:49:09.148652"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "bills_buy",
-    "rate": 237.06,
+    "rate": 238.95,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446533"
+    "scraped_at": "2026-12-28T15:49:09.148655"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "bills_sell",
-    "rate": 255.16,
+    "rate": 257.06,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446534"
+    "scraped_at": "2026-12-28T15:49:09.148657"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_buy",
-    "rate": 238.41,
+    "rate": 240.32,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446536"
+    "scraped_at": "2026-12-28T15:49:09.148659"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "tt_sell",
-    "rate": 253.81,
+    "rate": 255.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446538"
+    "scraped_at": "2026-12-28T15:49:09.148660"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "card_buy",
-    "rate": 237.43,
+    "rate": 239.32,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446540"
+    "scraped_at": "2026-12-28T15:49:09.148662"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "BHD",
     "currency_name": "Bahraini Dinar",
     "transaction_type": "card_sell",
-    "rate": 254.79,
+    "rate": 256.69,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446542"
+    "scraped_at": "2026-12-28T15:49:09.148664"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "bills_buy",
-    "rate": 288.0,
+    "rate": 290.23,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446545"
+    "scraped_at": "2026-12-28T15:49:09.148667"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "bills_sell",
-    "rate": 310.46,
+    "rate": 312.87,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446547"
+    "scraped_at": "2026-12-28T15:49:09.148669"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_buy",
-    "rate": 289.64,
+    "rate": 291.89,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446549"
+    "scraped_at": "2026-12-28T15:49:09.148670"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "tt_sell",
-    "rate": 308.82,
+    "rate": 311.21,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446550"
+    "scraped_at": "2026-12-28T15:49:09.148672"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "card_buy",
-    "rate": 288.45,
+    "rate": 290.68,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446552"
+    "scraped_at": "2026-12-28T15:49:09.148674"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "KWD",
     "currency_name": "Kuwaiti Dinar",
     "transaction_type": "card_sell",
-    "rate": 310.01,
+    "rate": 312.42,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446554"
+    "scraped_at": "2026-12-28T15:49:09.148675"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "bills_buy",
-    "rate": 24.39,
+    "rate": 24.57,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446557"
+    "scraped_at": "2026-12-28T15:49:09.148679"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "bills_sell",
-    "rate": 26.53,
+    "rate": 26.73,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446559"
+    "scraped_at": "2026-12-28T15:49:09.148680"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "tt_buy",
-    "rate": 24.53,
+    "rate": 24.71,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446561"
+    "scraped_at": "2026-12-28T15:49:09.148682"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "tt_sell",
-    "rate": 26.39,
+    "rate": 26.59,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446563"
+    "scraped_at": "2026-12-28T15:49:09.148684"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "card_buy",
-    "rate": 24.42,
+    "rate": 24.61,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446565"
+    "scraped_at": "2026-12-28T15:49:09.148685"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "QAR",
     "currency_name": "QAR",
     "transaction_type": "card_sell",
-    "rate": 26.49,
+    "rate": 26.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446566"
+    "scraped_at": "2026-12-28T15:49:09.148687"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "cash_buy",
-    "rate": 13.35,
+    "rate": 13.46,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446572"
+    "scraped_at": "2026-12-28T15:49:09.148692"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "cash_sell",
-    "rate": 14.54,
+    "rate": 14.66,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446574"
+    "scraped_at": "2026-12-28T15:49:09.148694"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "bills_buy",
-    "rate": 13.17,
+    "rate": 13.28,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446576"
+    "scraped_at": "2026-12-28T15:49:09.148695"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "bills_sell",
-    "rate": 14.58,
+    "rate": 14.7,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446578"
+    "scraped_at": "2026-12-28T15:49:09.148697"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "tt_buy",
-    "rate": 13.25,
+    "rate": 13.35,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446579"
+    "scraped_at": "2026-12-28T15:49:09.148699"
   },
   {
     "bank_name": "HDFC",
     "currency_code": "CNH",
     "currency_name": "Chinese Yuan (Offshore)",
     "transaction_type": "tt_sell",
-    "rate": 14.51,
+    "rate": 14.62,
     "base_currency": "INR",
-    "scraped_at": "2026-12-27T12:50:46.446581"
+    "scraped_at": "2026-12-28T15:49:09.148700"
   }
 ]
